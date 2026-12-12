@@ -4,7 +4,7 @@ This is the working guide for Five Acre Wood School’s Research Unit and anyone
 
 [Copy the AI prompt](#a-prompt-to-give-an-ai-editor) · [Find the right file](#where-to-make-a-change) · [Check a change](#checks-before-merging) · [Recover a version](#publishing-and-recovering-a-change)
 
-**Handover on 11 December 2026.** This version is a design preview. The public Microsoft Forms and upload fields are empty, the research strategy is under preparation, and the privacy and accessibility notices are drafts. The current handbook is version 1.2. Its PDF has selectable text but lacks structure tags and bookmarks. Check the latest repository values and the school’s approvals when picking up any of these items.
+**Handover on 11 December 2026.** This version is a design preview. The public Microsoft Forms and upload fields are empty, the research strategy is under preparation, and the privacy and accessibility notices are drafts. The current handbook is version 1.2. Its PDF (restyled on 12 December 2026, same wording) is tagged, with bookmarks, British English language and alt text for Figure 1. The editable Word source is kept outside the repository. Check the latest repository values and the school’s approvals when picking up any of these items.
 
 ## Make one update on GitHub
 
