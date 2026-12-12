@@ -567,3 +567,10 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .to-top { width: 3rem; min-height: 3rem; padding: 0; gap: 0; }
   .to-top .to-top-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+
+/* Homepage: explain the name under the heading, and give the hero text more room. */
+.hero h1 { margin-bottom: 1.1rem; }
+.hero-name { max-width: 34rem; margin: 0 auto 1.35rem; color: var(--green); font: 400 clamp(1.12rem, 1.6vw, 1.35rem)/1.35 var(--display); letter-spacing: -.01em; text-wrap: balance; }
+.hero-name { font-style: italic; }
+.hero-name strong { font-weight: 700; }
+.hero-copy > p:last-child { line-height: 1.7; }
