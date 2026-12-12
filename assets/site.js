@@ -70,11 +70,34 @@ function showFamilySection() {
 window.addEventListener("hashchange", showFamilySection);
 showFamilySection();
 
-// Close the Guidance menu with Escape or a click elsewhere.
+// The Guidance menu: close it with Escape or a click elsewhere, and keep it inside the window.
 for (const group of document.querySelectorAll(".nav-group")) {
   document.addEventListener("click", event => { if (!group.contains(event.target)) group.open = false; });
   group.addEventListener("keydown", event => {
     if (event.key === "Escape" && group.open) { group.open = false; group.querySelector("summary").focus(); }
+  });
+  // Keep the open menu inside the window (tablet widths put the Guidance item near the right edge).
+  // Before it opens, choose which side to open towards; once open, nudge it if it still sticks out.
+  const placeMenu = () => {
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    const width = document.documentElement.clientWidth;
+    const item = group.getBoundingClientRect();
+    const menuWidth = Math.min(26 * rem, width * 0.92);
+    group.classList.toggle("menu-end", item.left + menuWidth > width - 8 && item.right - menuWidth >= 8);
+  };
+  placeMenu();
+  window.addEventListener("resize", placeMenu);
+  group.querySelector("summary").addEventListener("click", () => { if (!group.open) placeMenu(); });
+  group.addEventListener("toggle", () => {
+    const menu = group.querySelector(".nav-menu");
+    if (!menu) return;
+    menu.style.transform = "";
+    if (!group.open || getComputedStyle(menu).position !== "absolute") return;
+    const box = menu.getBoundingClientRect();
+    const width = document.documentElement.clientWidth; // the layout width, which stays put if a phone or tablet zooms out
+    const gap = 8;
+    const shift = box.right > width - gap ? width - gap - box.right : (box.left < gap ? gap - box.left : 0);
+    if (shift) menu.style.transform = "translateX(" + Math.round(shift) + "px)";
   });
 }
 
