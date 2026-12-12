@@ -200,12 +200,6 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .email-checklist { display: grid; gap: .6rem; margin: .8rem 0 0; padding: 0; list-style: none; }
 .email-checklist li { display: flex; align-items: flex-start; gap: .55rem; font-size: .95rem; line-height: 1.4; }
 .email-checklist .spot { width: 1.95rem; }
-.email-guide-link { display: inline-flex; align-items: center; justify-content: space-between; gap: .8rem; max-width: 100%; padding: .65rem .9rem; border: 1px solid #afc8a4; border-radius: .7rem; background: #f1f6ea; text-decoration: none; }
-.email-guide-link strong { display: block; text-decoration: underline; text-underline-offset: .17em; }
-.email-guide-link small { display: block; margin-top: .15rem; color: var(--muted); font-size: .88rem; }
-.email-guide-link .spot { width: 2.85rem; }
-.email-guide-link:is(:hover, :focus-visible) { background: #e6f0df; border-color: var(--green); }
-.contact-below { display: none; }
 @media screen and (min-width: 51.01rem) and (min-height: 36rem) {
   .page-aside { position: sticky; top: 1rem; }
 }
@@ -291,7 +285,15 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .evidence-link { display: inline-block; padding-block: .15rem; font-weight: 700; line-height: 1.35; }
 .evidence-source { display: block; color: var(--muted); font-size: .85rem; }
 .prose .evidence-list p { margin: .2rem 0 0; }
-.family-ideas { margin-top: 1.8rem; }
+.family-ideas { display: flex; align-items: center; gap: .8rem; margin-top: 1.8rem; padding: .8rem 1rem; border: 1px solid #d7dec8; border-radius: .9rem; background: var(--cream); }
+.family-ideas .spot { flex: none; width: 3rem; }
+.email-address { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; overflow-wrap: anywhere; }
+.email-address a { font-weight: 700; }
+.copy-email { min-height: 2.75rem; padding: .3rem .75rem; border: 1px solid var(--green); border-radius: .45rem; background: #fff; color: var(--green); font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
+.copy-email:is(:hover,:focus-visible) { background: #e6f0df; }
+.copy-status { color: var(--green); font-size: .88rem; font-weight: 700; }
+.contact-reasons { margin: .2rem 0 1rem; }
+.contact-reasons li { margin-bottom: .35rem; }
 :is(.family-navigation, .guidance-navigation) { display: flex; flex-wrap: wrap; gap: .6rem; }
 :is(.family-navigation, .guidance-navigation) a { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: .45rem .9rem; border: 1px solid #b4cbb0; border-radius: .65rem; background: #f0f5eb; font-weight: 700; }
 :is(.family-navigation, .guidance-navigation) a:is(:hover,:focus-visible) { background: #e3efdc; }
@@ -388,7 +390,7 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .branch-tag { width: 33%; padding: .3rem; min-height: 2.75rem; font-size: .82rem; }
 }
 @media print {
-  .page-tools, .work-with-us .primary-link { display: none; }
+  .page-tools, .work-with-us .primary-link, .copy-email { display: none; }
   .charter-print { display: block; }
   .charter-art,.branch-region,.charter-map > p { display: none; }
   .charter-map { margin: 0; padding: 0 0 0 1rem; border: 0; background: transparent; }
@@ -419,9 +421,6 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .site-header .header-inner { padding-block: .75rem .2rem; }
   .site-header nav { gap: 0 1.1rem; }
   .page-body { grid-template-columns: 1fr; gap: 1.7rem; }
-  .contact-right { display: none; }
-  .contact-below { display: inline; }
-  .email-guide-link .spot { transform: rotate(105deg); }
 }
 @media (max-width: 40rem) {
   .wrap { width: calc(100% - 2rem); }
@@ -470,7 +469,7 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .page-heading-inner { display: block; }
   .prose { padding-inline-start: 0; }
   body { background: white; color: black; }
-  .site-header, .site-footer, .preview-banner, .skip, .email-guide-link, .back-link { display: none; }
+  .site-header, .site-footer, .preview-banner, .skip, .back-link { display: none; }
   .page-aside { margin-top: 1rem; break-inside: avoid; }
   .wrap { width: 100%; }
   .page-heading { padding: 0; background: white; border: 0; }

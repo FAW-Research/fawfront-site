@@ -51,11 +51,4 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
   <p class="family-return"><a href="#choose-heading">{% include arrow.html dir="left" %} Back to Who is this for?</a></p>
 </section>
 
-<section markdown="0" class="work-with-us family-ideas" id="suggest-a-question" tabindex="-1" aria-labelledby="question-heading">
-  {% include spot.html name="message-flower" %}
-  <div>
-    <h2 id="question-heading">Suggest a research question</h2>
-    <p>Pupils and families can suggest something for the school to investigate. Speak to a member of staff or email <a href="mailto:{{ site.data.research.email }}?subject=A%20question%20for%20the%20Research%20Unit">{{ site.data.research.email }}</a>.</p>
-    {% if site.work.size > 0 %}<p><a href="{{ '/our-work/' | relative_url }}">Read the school’s research updates and findings</a></p>{% endif %}
-  </div>
-</section>
+<p markdown="0" class="family-ideas" id="suggest-a-question" tabindex="-1">{% include spot.html name="message-flower" %}<span><strong>Have an idea for the school to investigate?</strong> Speak to a member of staff or <a href="{{ '/about/' | relative_url }}#contact">contact the Research Unit</a>.{% if site.work.size > 0 %} You can also <a href="{{ '/our-work/' | relative_url }}">read the school’s research updates and findings</a>.{% endif %}</span></p>
