@@ -7,7 +7,7 @@ description: Start with the school’s Research Handbook and guidance for planni
 ---
 <nav markdown="0" class="guidance-navigation" aria-label="On this page">
   <a href="#school-guidance">School guidance and downloads</a>
-  <a href="#research-evidence">Explore the research evidence tree <span aria-hidden="true">↓</span></a>
+  <a href="#research-evidence">Explore the research evidence tree <span aria-hidden="true">{% include arrow.html dir="down" %}</span></a>
 </nav>
 <h2 class="illustrated-heading" id="school-guidance" tabindex="-1">{% include spot.html name="guide-folder" %}School guidance and downloads</h2>
 <section markdown="0" class="guidance-resources" aria-labelledby="school-guidance">

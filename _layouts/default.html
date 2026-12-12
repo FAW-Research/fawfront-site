@@ -39,7 +39,7 @@
   <main id="main" class="{% if page.home %}home-main{% else %}content-main theme-{{ page.section }}{% endif %}" tabindex="-1">
     {% unless page.home %}<nav class="page-tools" aria-label="Page controls">
       <div class="wrap page-tools-inner">
-        {% if page.work_entry %}<a href="{{ '/our-work/' | relative_url }}">← Our work and impact</a>{% elsif page.charter_branch %}<a href="{{ '/charter/' | relative_url }}#charter-branches">← Charter tree</a>{% else %}<a href="{{ '/' | relative_url }}">← Home</a>{% endif %}
+        {% if page.work_entry %}<a href="{{ '/our-work/' | relative_url }}">{% include arrow.html dir="left" %} Our work and impact</a>{% elsif page.charter_branch %}<a href="{{ '/charter/' | relative_url }}#charter-branches">{% include arrow.html dir="left" %} Charter tree</a>{% else %}<a href="{{ '/' | relative_url }}">{% include arrow.html dir="left" %} Home</a>{% endif %}
       </div>
     </nav>{% endunless %}
     {{ content }}
@@ -51,10 +51,10 @@
         <a href="{{ '/about/' | relative_url }}#work-with-us">Placements and collaborations</a>
         <a href="{{ '/privacy/' | relative_url }}"{% if page.section == 'privacy' %} aria-current="page"{% endif %}>Privacy notice</a>
         <a href="{{ '/accessibility/' | relative_url }}"{% if page.section == 'accessibility' %} aria-current="page"{% endif %}>Accessibility statement</a>
-        <a href="{{ site.data.research.school_url }}">Five Acre Wood School ↗</a>
+        <a href="{{ site.data.research.school_url }}">Five Acre Wood School {% include arrow.html dir="up-right" %}</a>
       </div>
     </div>
-    <a class="to-top" href="#top"><span aria-hidden="true">↑</span> Back to top</a>
+    <a class="to-top" href="#top"><span aria-hidden="true">{% include arrow.html dir="up" %}</span><span class="to-top-label">Back to top</span></a>
   </footer>
   <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
 </body>

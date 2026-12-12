@@ -28,7 +28,7 @@ Complete **Part 1 of the External Research and Collaboration Form** in Microsoft
 {% include form-action.html url=site.data.research.external_part_1 label="Part 1 application form" action="Complete Part 1 online" %}
 
 {% if site.data.research.external_upload_url %}
-<p><a class="document-action" href="{{ site.data.research.external_upload_url | escape }}">Upload your Part 1 supporting documents <span aria-hidden="true">↗</span></a></p>
+<p><a class="document-action" href="{{ site.data.research.external_upload_url | escape }}">Upload your Part 1 supporting documents <span aria-hidden="true">{% include arrow.html dir="up-right" %}</span></a></p>
 <p>When identifying your documents, use the same project title and lead applicant’s name as in Part 1. Include your FAW ID if one has been issued.</p>
 {% else %}
 <p>Email your supporting documents to <a href="mailto:{{ site.data.research.email }}">{{ site.data.research.email }}</a>.</p>

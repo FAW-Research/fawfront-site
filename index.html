@@ -18,7 +18,7 @@ home: true
             <g class="region-feedback"><use class="region-outline" href="#outline-external"/><g transform="translate(455 165) rotate(36)"><g class="sprout"><use href="#new-leaves"/></g></g></g>
           </svg>
           <div><h2>External researchers</h2><p>Branch out with a project at Five Acre Wood.</p></div>
-          <span class="route-arrow" aria-hidden="true">↗</span>
+          <span class="route-arrow" aria-hidden="true">{% include arrow.html dir="up-right" %}</span>
         </a>
       </div>
       <div class="route route-hub">
@@ -28,7 +28,7 @@ home: true
             <g class="region-feedback"><use class="region-outline" href="#outline-hub"/></g>
           </svg>
           <div><h2>The FAWfront</h2><p>Meet the team and grow a project with us.</p></div>
-          <span class="route-arrow" aria-hidden="true">↗</span>
+          <span class="route-arrow" aria-hidden="true">{% include arrow.html dir="up-right" %}</span>
         </a>
       </div>
       <div class="route route-staff">
@@ -38,7 +38,7 @@ home: true
             <g class="region-feedback"><use class="region-outline" href="#outline-staff"/><g transform="translate(1037 181) rotate(33)"><g class="sprout"><use href="#new-leaves"/></g></g></g>
           </svg>
           <div><h2>Internal research</h2><p>Grow a project rooted in your school practice.</p></div>
-          <span class="route-arrow" aria-hidden="true">↗</span>
+          <span class="route-arrow" aria-hidden="true">{% include arrow.html dir="up-right" %}</span>
         </a>
       </div>
     </div>
@@ -50,12 +50,12 @@ home: true
     <a class="grove-guide guide-routes" href="{{ '/choose-a-route/' | relative_url }}">
       <img class="guide-art" src="{{ '/assets/route-signpost-tree.webp' | relative_url }}" width="512" height="384" alt="">
       <div class="guide-copy"><h3>Which route should I use?</h3><p>Find the starting point for a school-led, external or joint project.</p></div>
-      <span class="guide-arrow" aria-hidden="true">→</span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
     </a>
     <a class="grove-guide guide-families" href="{{ '/pupils-and-families/' | relative_url }}">
       <img class="guide-art" src="{{ '/assets/family-listening-tree.webp' | relative_url }}" width="512" height="384" alt="">
       <div class="guide-copy"><h3>Key information for pupils, families and carers</h3><p>Find out what taking part involves, how to ask questions and how to share your ideas.</p></div>
-      <span class="guide-arrow" aria-hidden="true">→</span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
     </a>
   </nav>
 </section>

@@ -1,0 +1,3 @@
+{%- assign d = include.dir | default: "right" -%}
+<svg class="arrow-icon" viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false"{% if d == "up-right" %} style="transform: rotate(-45deg)"{% elsif d == "up" %} style="transform: rotate(-90deg)"{% elsif d == "down" %} style="transform: rotate(90deg)"{% elsif d == "left" %} style="transform: rotate(180deg)"{% endif %}><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+{%- comment -%} Shared arrow icon. Use dir="right" (default), "up-right", "up", "down" or "left". Drawn as SVG so it looks the same on every phone and browser. {%- endcomment -%}
