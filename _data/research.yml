@@ -1,16 +1,16 @@
 preview: false
 email: research@five-acre.kent.sch.uk
 school_url: https://www.fiveacrewood.co.uk/
-external_part_1:
+external_part_1: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUNFhYQVQ0S1dUNENFSFE1MDZUSFA3QU9EOCQlQCN0PWcu"
 external_upload_url:
-staff_part_1:
-staff_part_2:
+staff_part_1: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUQ1NIUkpUR0wxWk05OVBSRkNFT0kxTllCUiQlQCN0PWcu"
+staff_part_2: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUMzZUTk4xTFo5Q0c4WDBTUDQxVjFIU0tSRyQlQCN0PWcu"
 handbook: /assets/research-handbook.pdf
 handbook_version: "1.2"
 consent_guidance:
-amendment_form:
-incident_form:
-closure_form:
+amendment_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUNjJIN0ozSE81T0ZVNllNT0s0M1Q0MVo0RyQlQCN0PWcu"
+incident_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUOVRYWUNZSEcxNkFGR1lRSDhFWllNVkpIWSQlQCN0PWcu"
+closure_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUN1dIQU5JUkZQWVVGSkhPRjc1RjlZT0lQOSQlQCN0PWcu"
 research_strategy:
 # Optional direct download URLs when an external host uses a separate viewer.
 handbook_download:
