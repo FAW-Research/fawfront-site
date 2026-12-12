@@ -324,7 +324,7 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .page-tools-inner { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 3.35rem; padding-block: .22rem; color: var(--green); font-size: .89rem; font-weight: 700; }
 .page-tools-inner > a:first-child { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .to-top { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: calc(1.55rem + env(safe-area-inset-bottom)); z-index: 5; box-shadow: 0 3px 12px #103d2b35; display: inline-flex; align-items: center; justify-content: center; flex: none; gap: .55rem; min-height: 2.75rem; padding: .35rem 1.05rem; border: 2px solid #135735; border-radius: 2rem; background: #145f3c; color: white; font-size: .89rem; font-weight: 700; text-decoration: none; }
-.to-top span { font-size: 1.28rem; line-height: 1; }
+.to-top > span:first-child { font-size: 1.28rem; line-height: 1; display: inline-flex; }
 .to-top:is(:hover,:focus-visible) { background: #0a452b; text-decoration: underline; }
 html { scroll-padding-block: 1rem 4.75rem; }
 .page-body:not(.with-contact) { display: block; max-width: 54rem; }
@@ -559,3 +559,11 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .prose .notice-status { padding: .6rem .9rem; border-left: 3px solid #a17b35; background: #fbf4df; font-weight: 700; }
 .form-action { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
 .form-privacy { font-size: .88rem; }
+.arrow-icon { display: inline-block; flex: none; width: 1em; height: 1em; vertical-align: -.12em; }
+.route-arrow .arrow-icon, .guide-arrow .arrow-icon { width: 1.05rem; height: 1.05rem; }
+
+/* Phones: compact round Back to top button so it does not cover card arrows. The label stays available to screen readers. */
+@media (max-width: 40rem) {
+  .to-top { width: 3rem; min-height: 3rem; padding: 0; gap: 0; }
+  .to-top .to-top-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}

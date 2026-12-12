@@ -7,11 +7,11 @@ description: Start with who leads the project. A Five Acre Wood staff member can
 <section markdown="0" class="resource-cards route-options" aria-label="Routes by project lead">
   <a class="resource-card route-external" href="{{ '/external-researchers/' | relative_url }}">
     <img src="{{ '/assets/grove-external.webp' | relative_url }}" alt="" width="648" height="440">
-    <span><strong>Externally led</strong><small>A university or another external organisation leads the project and wants to involve Five Acre Wood.</small><b>Go to external researchers <span aria-hidden="true">→</span></b></span>
+    <span><strong>Externally led</strong><small>A university or another external organisation leads the project and wants to involve Five Acre Wood.</small><b>Go to external researchers <span aria-hidden="true">{% include arrow.html dir="right" %}</span></b></span>
   </a>
   <a class="resource-card route-staff" href="{{ '/staff/' | relative_url }}">
     <img src="{{ '/assets/grove-staff.webp' | relative_url }}" alt="" width="451" height="440">
-    <span><strong>School led</strong><small>Five Acre Wood staff lead the research or a structured evaluation of school practice.</small><b>Go to internal research <span aria-hidden="true">→</span></b></span>
+    <span><strong>School led</strong><small>Five Acre Wood staff lead the research or a structured evaluation of school practice.</small><b>Go to internal research <span aria-hidden="true">{% include arrow.html dir="right" %}</span></b></span>
   </a>
 </section>
 
