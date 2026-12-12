@@ -18,7 +18,7 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
 
 <section markdown="0" aria-labelledby="your-child">
   <h2 class="illustrated-heading" id="your-child" tabindex="-1">{% include spot.html name="open-charter" %}For parents and carers</h2>
-  <p><strong>You are under no pressure to give permission for your child to take part.</strong> You can decline without giving a reason.</p>
+  <p>If you receive a request for you or your child to take part in research, it is your choice. <strong>You are under no pressure to give permission for your child to take part.</strong> You can decline without giving a reason.</p>
   <p>Before asking for a decision, the researcher should give you and your child accessible information covering these points.</p>
   <ul>
     <li>Why your child is being invited, what they would do, with whom, for how long, and any possible benefits or risks.</li>
@@ -27,8 +27,9 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
   </ul>
   <p>You should have time to discuss the invitation, ask questions and get answers <strong>before you decide</strong>.</p>
   <h3>How is my child’s choice respected?</h3>
+  <p>Research uses three words for this. Consent is the formal, legal permission. Assent and dissent are about your child’s own wishes, and they are respected even after consent has been given.</p>
   <dl class="family-terms">
-    <dt>Consent</dt><dd>An informed, freely made decision to take part. The researcher explains whose consent is needed, including when your child can give their own.</dd>
+    <dt>Consent</dt><dd>The formal, legal permission for someone to take part. It must be informed and freely given. Usually a parent or carer gives consent for their child. Some young people can give their own consent, for example many young people aged 16 or over. The researcher explains whose consent is needed.</dd>
     <dt>Assent</dt><dd>Your child shows they want to join in, perhaps by signing “yes”. The researcher should check throughout, even when you have agreed. Silence alone cannot show assent.</dd>
     <dt>Dissent</dt><dd>Your child shows they want to decline or stop. If their wishes are unclear, the researcher pauses and checks. If your child declines or uncertainty continues, the activity stops.</dd>
   </dl>
