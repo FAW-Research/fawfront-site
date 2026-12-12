@@ -6,9 +6,9 @@ section: guidance
 library_page: true
 description: Start with the school’s Research Handbook and guidance for planning a project. Further down, the research evidence tree links to education research, SEND and inclusion resources, professional learning and journals.
 ---
-<nav markdown="0" class="guidance-navigation" aria-label="On this page">
-  <a href="#school-guidance">School guidance and downloads</a>
-  <a href="#research-evidence">Explore the research evidence tree <span aria-hidden="true">{% include arrow.html dir="down" %}</span></a>
+<nav markdown="0" class="guide-tiles" aria-label="On this page">
+  <a class="guide-tile guide-tile-school" href="#school-guidance"><svg class="guide-tile-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#guide-folder"/></svg><span class="guide-tile-text"><strong>School guidance and downloads</strong><small>The Research Handbook and documents for planning a project</small></span></a>
+  <a class="guide-tile guide-tile-tree" href="#research-evidence"><svg class="guide-tile-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#garden-grown"/></svg><span class="guide-tile-text"><strong>Research evidence tree</strong><small>Education research, SEND and inclusion, professional learning and journals</small></span></a>
 </nav>
 <h2 class="illustrated-heading" id="school-guidance" tabindex="-1">{% include spot.html name="guide-folder" %}School guidance and downloads</h2>
 <section markdown="0" class="guidance-resources" aria-labelledby="school-guidance">
