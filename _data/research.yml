@@ -10,7 +10,7 @@ handbook_version: "1.2"
 consent_guidance:
 amendment_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUNjJIN0ozSE81T0ZVNllNT0s0M1Q0MVo0RyQlQCN0PWcu"
 incident_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUOVRYWUNZSEcxNkFGR1lRSDhFWllNVkpIWSQlQCN0PWcu"
-closure_form:
+closure_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nhh1x0qyo0qgd6C5j47Rw2cxxCvaaeFIuH6rLB2XdTBUN1dIQU5JUkZQWVVGSkhPRjc1RjlZT0lQOSQlQCN0PWcu"
 research_strategy:
 # Optional direct download URLs when an external host uses a separate viewer.
 handbook_download:
