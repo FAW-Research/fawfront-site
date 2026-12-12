@@ -72,19 +72,42 @@ for (const group of document.querySelectorAll(".nav-group")) {
 }
 
 // Back link: return to the page the visitor came from on this site; otherwise keep the parent page link.
+// While an in-page view is open (a family section, a project stage or a research branch), it returns to that view's chooser.
 (function () {
   const link = document.querySelector(".back-link");
+  if (!link) return;
+  const label = link.querySelector(".back-link-label");
+  const page = { href: link.getAttribute("href"), text: label.textContent, history: false };
   const data = document.getElementById("page-labels");
-  if (!link || !data || !document.referrer) return;
-  let from;
-  try { from = new URL(document.referrer); } catch (error) { return; }
-  if (from.origin !== window.location.origin || from.pathname === window.location.pathname) return;
-  const labels = JSON.parse(data.textContent);
-  const label = labels[from.pathname];
-  if (!label) return;
-  link.href = from.pathname + from.search + from.hash;
-  link.querySelector(".back-link-label").textContent = label;
+  if (data && document.referrer) {
+    try {
+      const from = new URL(document.referrer);
+      const known = JSON.parse(data.textContent)[from.pathname];
+      if (from.origin === window.location.origin && from.pathname !== window.location.pathname && known) {
+        page.href = from.pathname + from.search + from.hash;
+        page.text = known;
+        page.history = true;
+      }
+    } catch (error) { /* keep the parent page link */ }
+  }
+  const views = [
+    [".family-panel", "#choose-heading", "Who is this for?"],
+    [".stage-panel", "#project-stages", "Project stages"],
+    [".evidence-panel", "#research-evidence", "Research evidence tree"]
+  ];
+  let view = null;
+  let moved = false;
+  function update() {
+    const id = window.location.hash.slice(1);
+    const target = id && !id.startsWith("/") ? document.getElementById(id) : null;
+    view = target ? views.find(([selector]) => target.matches(selector)) : null;
+    link.setAttribute("href", view ? view[1] : page.href);
+    label.textContent = view ? view[2] : page.text;
+  }
   link.addEventListener("click", event => {
-    if (window.history.length > 1) { event.preventDefault(); window.history.back(); }
+    // Going back through history is only safe before any in-page moves; afterwards follow the link.
+    if (!view && page.history && !moved && window.history.length > 1) { event.preventDefault(); window.history.back(); }
   });
+  window.addEventListener("hashchange", () => { moved = true; update(); });
+  update();
 })();
