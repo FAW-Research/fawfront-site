@@ -1,5 +1,5 @@
 <div class="team-member">
-  {% assign portrait = site.static_files | where: "path", include.portrait | first %}
+  {% assign portrait = nil %}{% if include.portrait %}{% assign portrait = site.static_files | where: "path", include.portrait | first %}{% endif %}
   {% if portrait %}
   <img class="member-photo" src="{{ portrait.path | relative_url }}" width="144" height="144" alt="" loading="lazy">
   {% else %}

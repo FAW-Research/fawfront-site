@@ -1,0 +1,9 @@
+<h3 class="gov-members-title">Members</h3>
+{% if include.members and include.members.size > 0 %}
+<div class="team-profiles">
+  {% for m in include.members %}{% include team-member.html initials=m.initials portrait=m.portrait name=m.name role=m.role bio=m.bio %}{% endfor %}
+</div>
+{% else %}
+<p class="gov-members">The {{ include.group }}’s members will be added here in due course.</p>
+{% endif %}
+{%- comment -%} Member cards for a governance group, from _data/governance.yml. {%- endcomment -%}
