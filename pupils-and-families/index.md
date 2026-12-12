@@ -4,20 +4,23 @@ title: Key information for pupils, families and carers
 section: community
 description: Taking part in research at Five Acre Wood is voluntary. Pupils receive their usual teaching and support whatever they or their families decide.
 ---
-<nav markdown="0" class="family-navigation" aria-label="On this page">
-  <a href="#for-pupils">For pupils</a>
-  <a href="#your-child">For parents and carers</a>
-</nav>
+<div markdown="0" class="family-chooser">
+  <h2 id="choose-heading">Who is this for?</h2>
+  <nav class="family-cards" aria-labelledby="choose-heading">
+    <a class="family-card family-card-pupils" href="#for-pupils"><svg class="family-card-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#family-pupil"/></svg><span class="family-card-text"><strong>For pupils</strong><small>Your choice and your voice</small></span></a>
+    <a class="family-card family-card-carers" href="#your-child"><svg class="family-card-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#family-carer"/></svg><span class="family-card-text"><strong>For parents and carers</strong><small>Deciding about your child taking part</small></span></a>
+  </nav>
+</div>
 
-<section markdown="0" aria-labelledby="for-pupils">
-  <h2 class="illustrated-heading" id="for-pupils" tabindex="-1">{% include spot.html name="voices" %}For pupils</h2>
+<section markdown="0" class="family-panel family-panel-pupils" id="for-pupils" tabindex="-1" aria-labelledby="for-pupils-heading">
+  <h2 class="illustrated-heading" id="for-pupils-heading">{% include spot.html name="family-pupil" %}For pupils</h2>
   <p>A researcher might invite you to try an activity or share your views. You can ask them to show you what would happen and talk it through with someone you trust.</p>
   <p><strong>You can say yes or no, ask for a break, or stop.</strong> You can change your mind at any time. Use speech, signs, gestures, pictures or a device.</p>
   <p>You can ask researchers to share what they find out in a way that works for you.</p>
 </section>
 
-<section markdown="0" aria-labelledby="your-child">
-  <h2 class="illustrated-heading" id="your-child" tabindex="-1">{% include spot.html name="open-charter" %}For parents and carers</h2>
+<section markdown="0" class="family-panel family-panel-carers" id="your-child" tabindex="-1" aria-labelledby="your-child-heading">
+  <h2 class="illustrated-heading" id="your-child-heading">{% include spot.html name="family-carer" %}For parents and carers</h2>
   <p>If you receive a request for you or your child to take part in research, it is your choice. Some projects are led by the Research Unit or Five Acre Wood staff, and others by external researchers. <strong>Whoever leads the project, you are under no pressure to give permission for your child to take part.</strong> You can decline without giving a reason, and saying no will not affect your child’s education, support or provision at school in any way.</p>
   <p>Before asking for a decision, the researcher should give you and your child accessible information covering these points.</p>
   <ul>
