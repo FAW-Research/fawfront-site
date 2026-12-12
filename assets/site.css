@@ -594,8 +594,10 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .family-panel:target, .family-panel.is-selected { display: block; }
 .family-panel:focus { outline: none; }
 .family-panel .spot { width: 3.6rem; }
+.prose .family-return { margin-top: 1.4rem; }
+.family-return a { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.75rem; padding: .35rem .8rem; border: 1px solid var(--green); border-radius: .5rem; font-weight: 700; }
 @media (max-width: 34rem) { .family-cards { gap: .65rem; } .prose .family-card { padding: .8rem .55rem .9rem; } .family-card-text small { font-size: .82rem; } }
-@media print { .family-chooser { display: none; } .family-panel { display: block !important; } }
+@media print { .family-chooser, .family-return { display: none; } .family-panel { display: block !important; } }
 
 /* Pupils: easy-read list, one idea per line with a picture. */
 .prose .easy-read { display: grid; gap: .65rem; margin: 1rem 0 0; padding: 0; list-style: none; }
