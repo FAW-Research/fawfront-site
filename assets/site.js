@@ -130,3 +130,17 @@ for (const button of document.querySelectorAll(".copy-email")) {
     setTimeout(() => { status.textContent = ""; }, 4000);
   });
 }
+
+// Back to top: show it only once the visitor has scrolled past most of the first screen.
+(function () {
+  const button = document.querySelector(".to-top");
+  if (!button) return;
+  let ticking = false;
+  function update() {
+    ticking = false;
+    button.classList.toggle("is-hidden", window.scrollY < window.innerHeight * 0.75);
+  }
+  window.addEventListener("scroll", () => { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();
