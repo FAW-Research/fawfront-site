@@ -47,3 +47,18 @@ function showEvidenceBranch(section) {
 
 window.addEventListener("hashchange", readStageFragment);
 readStageFragment();
+
+// Pupils and families: show the section for the card chosen, and mark that card.
+function showFamilySection() {
+  const cards = [...document.querySelectorAll(".family-card")];
+  if (!cards.length) return;
+  const id = window.location.hash.slice(1);
+  for (const panel of document.querySelectorAll(".family-panel")) panel.classList.toggle("is-selected", panel.id === id);
+  for (const card of cards) {
+    if (card.hash === "#" + id) card.setAttribute("aria-current", "true");
+    else card.removeAttribute("aria-current");
+  }
+}
+
+window.addEventListener("hashchange", showFamilySection);
+showFamilySection();
