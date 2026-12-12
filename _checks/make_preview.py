@@ -169,9 +169,9 @@ def build_preview(build, output):
         raise ValueError("No homepage in the build. Build Jekyll with an empty baseurl.")
     assets = build / "assets"
     css = (assets / "site.css").read_text() + "\n" + (HERE / "preview-reader.css").read_text()
-    home = home.replace('<link rel="stylesheet" href="/assets/site.css">', '<style>\n' + css + '\n</style>')
+    home = re.sub(r'<link rel="stylesheet" href="/assets/site\.css(\?v=\d+)?">', lambda m: '<style>\n' + css + '\n</style>', home)
     script = (assets / "site.js").read_text()
-    home = home.replace('<script src="/assets/site.js" defer></script>', '<script>\n' + script + '\n</script>')
+    home = re.sub(r'<script src="/assets/site\.js(\?v=\d+)?" defer></script>', lambda m: '<script>\n' + script + '\n</script>', home)
     pages = image_data(home.replace("</body>", "\n".join(templates) + "\n</body>"), build)
     reader_pages = "\n".join(
         reader_view(build, path, info, filenames.get(path, Path(unquote(path)).name))

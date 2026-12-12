@@ -9,7 +9,7 @@
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body id="top" tabindex="-1">
   {% include grove-shapes.html %}
@@ -34,10 +34,10 @@
         <details class="nav-group{% if page.section == 'guidance' or page.section == 'community' or page.section == 'routes' or page.section == 'governance' %} is-current{% endif %}">
           <summary>Guidance and resources <svg class="nav-caret" viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="nav-menu">
-            <a href="{{ '/guidance/' | relative_url }}"{% if page.section == 'guidance' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#guide-folder"/></svg><span><strong>Guidance and research resources</strong><small>The Research Handbook, planning documents and the research evidence tree</small></span></a>
-            <a href="{{ '/choose-a-route/' | relative_url }}"{% if page.section == 'routes' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#contact-branch"/></svg><span><strong>Which research route should I use?</strong><small>Find the right form, based on who leads your project</small></span></a>
-            <a href="{{ '/pupils-and-families/' | relative_url }}"{% if page.section == 'community' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#family-carer"/></svg><span><strong>Pupils, families and carers</strong><small>Taking part, saying no and suggesting a research question</small></span></a>
-            <a href="{{ '/research-governance/' | relative_url }}"{% if page.section == 'governance' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#gov-ethics"/></svg><span><strong>Research governance</strong><small>The ethics committee and governance advisory group</small></span></a>
+            <a href="{{ '/guidance/' | relative_url }}"{% if page.section == 'guidance' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" width="44" height="33" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#guide-folder"/></svg><span><strong>Guidance and research resources</strong><small>The Research Handbook, planning documents and the research evidence tree</small></span></a>
+            <a href="{{ '/choose-a-route/' | relative_url }}"{% if page.section == 'routes' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" width="44" height="33" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#contact-branch"/></svg><span><strong>Which research route should I use?</strong><small>Find the right form, based on who leads your project</small></span></a>
+            <a href="{{ '/pupils-and-families/' | relative_url }}"{% if page.section == 'community' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" width="44" height="33" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#family-carer"/></svg><span><strong>Pupils, families and carers</strong><small>Taking part, saying no and suggesting a research question</small></span></a>
+            <a href="{{ '/research-governance/' | relative_url }}"{% if page.section == 'governance' %} aria-current="page"{% endif %}><svg class="nav-menu-icon" width="44" height="33" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#gov-ethics"/></svg><span><strong>Research governance</strong><small>The ethics committee and governance advisory group</small></span></a>
           </div>
         </details>
         {% if site.data.research.other_sites.size > 0 %}<a href="{{ '/our-other-sites/' | relative_url }}"{% if page.section == 'others' %} aria-current="page"{% endif %}>Our other sites</a>{% endif %}
@@ -67,6 +67,6 @@
     </div>
     <a class="to-top" href="#top"><span aria-hidden="true">{% include arrow.html dir="up" %}</span><span class="to-top-label">Back to top</span></a>
   </footer>
-  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
