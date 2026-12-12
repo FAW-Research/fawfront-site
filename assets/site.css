@@ -626,3 +626,28 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .nav-menu { position: static; min-width: 0; margin: 0 0 .5rem; box-shadow: none; }
 }
 @media (prefers-reduced-motion: reduce) { .nav-caret { transition: none; } }
+
+/* Header: links to the school's other websites, top right. */
+.header-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; width: 100%; flex-wrap: wrap; }
+.site-header .other-sites { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem 1.1rem; width: auto; border: 0; padding: 0; }
+.site-header .other-sites .other-sites-label { color: #4d6153; text-decoration: none; font-size: .78rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
+.site-header .other-sites a { min-height: 2.75rem; gap: .3rem; color: var(--green); font-size: .84rem; font-weight: 600; text-decoration: underline; text-decoration-color: #b9d3ad; text-underline-offset: .2em; }
+.site-header .other-sites a:hover { text-decoration-color: currentColor; }
+@media (max-width: 51rem) { .header-top { align-items: flex-start; } .site-header .other-sites { order: 2; width: 100%; } }
+@media print { .other-sites { display: none; } }
+
+/* Our other sites: tiles */
+.prose .site-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.1rem; margin: .5rem 0 0; padding: 0; list-style: none; }
+.prose .site-tiles li { margin: 0; }
+.prose .site-tiles li::before { content: none; }
+.prose .site-tile { display: flex; flex-direction: column; height: 100%; padding: 1rem 1.1rem 1.15rem; border: 1px solid var(--border); border-radius: 1rem; background: #fffdf8; color: var(--ink); text-decoration: none; box-shadow: 0 2px 10px #103d2b14; }
+.site-tiles li:nth-child(1) .site-tile { background: #eef6ea; }
+.site-tiles li:nth-child(2) .site-tile { background: #fdf2e2; }
+.site-tiles li:nth-child(3) .site-tile { background: #eef4f8; }
+.site-tile-art { width: 100%; max-width: 10rem; height: auto; aspect-ratio: 4 / 3; margin: 0 auto .6rem; }
+.site-tile-text strong { display: block; font: 700 1.3rem/1.2 var(--display); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.site-tile-text em { display: block; margin-top: .2rem; color: var(--green); font-style: italic; font-weight: 600; }
+.site-tile-text small { display: block; margin-top: .5rem; color: #4d6153; font-size: .93rem; line-height: 1.5; }
+.site-tile-cta { display: inline-flex; align-items: center; gap: .3rem; margin-top: .8rem; color: var(--green); font-weight: 700; }
+.site-tile:hover { box-shadow: 0 6px 18px #103d2b22; }
+@media (prefers-reduced-motion: no-preference) { .site-tile { transition: transform .15s ease, box-shadow .15s ease; } .site-tile:hover { transform: translateY(-2px); } }

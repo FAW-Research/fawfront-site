@@ -18,3 +18,21 @@ research_strategy_download:
 consent_guidance_download:
 school_phone: "01622 743925"
 school_phone_link: "tel:01622743925"
+
+# Links in the header's "Our other sites" area (open in a new tab).
+other_sites:
+  - name: Five Acre Wood School
+    url: https://www.fiveacrewood.co.uk/
+    icon: os-school
+    tagline: The school’s main website
+    summary: An all-age (4 to 19) special school for children and young people with profound, severe and complex learning difficulties. News, events and information about the school.
+  - name: FAWfilling Futures
+    url: https://fawfillingfutures.co.uk/
+    icon: os-futures
+    tagline: The school’s charity
+    summary: Supports pupils by building partnerships and raising funds for projects that enhance learning and create new opportunities. Formerly Friends of Five Acre Wood and Grow 19.
+  - name: LEAF Training Partnership
+    url: https://www.leaftrainingpartnership.co.uk/
+    icon: os-leaf
+    tagline: Leading Education and Achievement For all
+    summary: The training partnership Five Acre Wood developed with mainstream school leaders, working with partnership schools in the Maidstone area.
