@@ -30,11 +30,12 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
 
 <section markdown="0" class="family-panel family-panel-carers" id="your-child" tabindex="-1" aria-labelledby="your-child-heading">
   <h2 class="illustrated-heading" id="your-child-heading">{% include spot.html name="family-carer" %}For parents and carers</h2>
-  <p>If you receive a request for you or your child to take part in research, it is your choice. Some projects are led by the Research Unit or Five Acre Wood staff, and others by external researchers. <strong>Whoever leads the project, you are under no pressure to give permission for your child to take part.</strong> You can decline without giving a reason, and saying no will not affect your child’s education, support or provision at school in any way.</p>
-  <p>Before asking for a decision, the researcher should give you and your child accessible information covering these points.</p>
+  <p>Parents and carers may be asked whether their child can take part in research, or invited to take part themselves, for example in an interview or a focus group. Some projects are led by the Research Unit or Five Acre Wood staff, and others by external researchers.</p>
+  <p><strong>Whoever leads the project, it is your choice, and you are under no pressure to say yes.</strong> You can decline for yourself, for your child or both, without giving a reason. Saying no will not affect your child’s education, support or provision at school in any way.</p>
+  <p>Before asking for a decision, the researcher should give you, and your child if they are invited, accessible information covering these points.</p>
   <ul>
-    <li>Why your child is being invited, what they would do, with whom, for how long, and any possible benefits or risks.</li>
-    <li>What information would be collected, who could see it and what happens to it if your child stops.</li>
+    <li>Why you or your child are being invited, what taking part would involve, with whom, for how long, and any possible benefits or risks.</li>
+    <li>What information would be collected, who could see it and what happens to it if you or your child stop taking part.</li>
     <li>Who to contact with questions or concerns, and how you can hear about the findings.</li>
   </ul>
   <p>You should have time to discuss the invitation, ask questions and get answers <strong>before you decide</strong>.</p>
