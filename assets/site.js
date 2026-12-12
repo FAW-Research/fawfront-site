@@ -91,7 +91,7 @@ for (const group of document.querySelectorAll(".nav-group")) {
     } catch (error) { /* keep the parent page link */ }
   }
   const views = [
-    [".family-panel", "#choose-heading", "Who is this for?"],
+    [".family-panel", "#choose-heading", (document.getElementById("choose-heading") || {}).textContent || "Who is this for?"],
     [".stage-panel", "#project-stages", "Project stages"],
     [".evidence-panel", "#research-evidence", "Research evidence tree"]
   ];

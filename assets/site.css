@@ -84,7 +84,7 @@ h1, h2 { text-wrap: balance; }
 }
 .route-external, .theme-external { --card: #e7f3dc; --card-border: #c9deba; --accent: #c9e7a6; --route-ink: #29703b; }
 .route-hub, .theme-about, .theme-guidance, .theme-charter, .theme-work, .theme-privacy, .theme-accessibility, .theme-routes { --card: #f1eaf8; --card-border: #e0d2eb; --accent: #e6d5f1; --route-ink: #815687; }
-.theme-community { --card: #f3f6e9; --card-border: #d6e3c5; --route-ink: #29703b; }
+.theme-community, .theme-governance { --card: #f3f6e9; --card-border: #d6e3c5; --route-ink: #29703b; }
 .route-staff, .theme-staff { --card: #e1f1f7; --card-border: #c7dee6; --accent: #c9e8f2; --route-ink: #216e88; }
 .grove-definitions { position: absolute; overflow: hidden; pointer-events: none; }
 .route-link {
@@ -334,7 +334,7 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .page-body:not(.with-contact) .prose { padding-inline-start: 0; }
 .page-body:not(.with-contact) .prose::before { display: none; }
 .theme-about .page-body { max-width: 61rem; }
-.theme-community .page-body { max-width: 48rem; }
+.theme-community .page-body, .theme-governance .page-body { max-width: 48rem; }
 .theme-about .prose > p { max-width: 71ch; }
 .handbook-download { max-width: 40rem; }
 .prose .handbook-download { flex-direction: row; align-items: center; }
@@ -582,6 +582,15 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .prose .family-card { display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: 1rem .9rem 1.1rem; border: 2px solid; border-radius: 1rem; color: var(--ink, #173d2b); text-align: center; text-decoration: none; }
 .prose .family-card-pupils { border-color: #cdb6df; background: #f4eefa; }
 .prose .family-card-carers { border-color: #ecc78f; background: #fdf3e2; }
+.prose .family-card-ethics { border-color: #9cc9dd; background: #e9f4f9; }
+.prose .family-card-advisory { border-color: #a9cf98; background: #ebf5e4; }
+.family-card-ethics[aria-current] { background: #dcedf5; }
+.family-card-advisory[aria-current] { background: #ddeed3; }
+.gov-points { margin: .4rem 0 1rem; padding: 0; list-style: none; }
+.gov-points li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: .9rem; align-items: start; margin-bottom: .75rem; }
+.gov-points .spot { width: 3rem; height: auto; }
+.prose .gov-members-title { margin: 1.2rem 0 .5rem; font-size: 1.15rem; }
+.gov-members { padding: .75rem 1rem; border: 1px dashed #a9c39d; border-radius: .7rem; background: #f6f9f1; }
 .family-card-art { width: 100%; max-width: 12rem; height: auto; aspect-ratio: 4 / 3; }
 .family-card-text strong { display: block; font: 700 clamp(1.15rem, 2.4vw, 1.4rem)/1.15 var(--display); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .family-card-text small { display: block; margin-top: .3rem; color: #4d6153; font-size: .9rem; line-height: 1.35; }

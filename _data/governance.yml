@@ -1,0 +1,13 @@
+# Members of the two research governance groups, shown on /research-governance/.
+# Leave a list empty ([]) to show "members will be added in due course".
+# To add someone, replace [] with entries like this (portrait is optional;
+# without a photo, the initials are shown instead):
+#
+# ethics_committee:
+#   - name: Full name
+#     initials: FN
+#     role: Role in the group, e.g. Chair
+#     portrait: /assets/people/full-name.jpg
+#     bio: One or two sentences about who they are.
+ethics_committee: []
+advisory_group: []
