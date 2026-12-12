@@ -41,8 +41,8 @@ def check(root, base):
         route = "/" + path.relative_to(root).as_posix()
         location = base + route
         for view in page.pdf_views:
-            require("download" not in view and view.get("target", "_self") == "_self",
-                    f"{route} should open the PDF in the current tab: {view['href']}")
+            require("download" not in view and view.get("target") == "_blank" and "new tab" in view.get("aria-label", ""),
+                    f"{route} should open the PDF in a new tab and say so: {view['href']}")
         for anchor, count in page.ids.items():
             require(count == 1, f"{route} has duplicate id {anchor}")
         for tag, reference in page.references:
