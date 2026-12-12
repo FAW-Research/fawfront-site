@@ -1,4 +1,4 @@
-<h3 class="gov-members-title">Members</h3>
+<h2 class="gov-members-title">Members</h2>
 {% if include.members and include.members.size > 0 %}
 <div class="team-profiles">
   {% for m in include.members %}{% include team-member.html initials=m.initials portrait=m.portrait name=m.name role=m.role bio=m.bio %}{% endfor %}

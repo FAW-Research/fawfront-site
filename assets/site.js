@@ -1,3 +1,10 @@
+// Links to the earlier in-page governance sections go to the groups' own pages.
+(function () {
+  const moved = { "ethics-committee": "ethics-committee/", "advisory-group": "advisory-group/" };
+  const id = window.location.hash.slice(1);
+  if (/\/research-governance\/$/.test(window.location.pathname) && moved[id]) window.location.replace(moved[id]);
+})();
+
 // Visitors may have links to a branch from the earlier, single-page charter.
 function followPreviousCharterLink() {
   const id = window.location.hash.slice(1);
