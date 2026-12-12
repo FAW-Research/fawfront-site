@@ -41,7 +41,7 @@
           </div>
         </details>
         {% if site.data.research.other_sites.size > 0 %}<a href="{{ '/our-other-sites/' | relative_url }}"{% if page.section == 'others' %} aria-current="page"{% endif %}>Our other sites</a>{% endif %}
-        {% if site.data.research.preview or site.work.size > 0 %}<a href="{{ '/our-work/' | relative_url }}"{% if page.section == 'work' %} aria-current="page"{% endif %}>Our work and impact</a>{% endif %}
+        <a href="{{ '/our-work/' | relative_url }}"{% if page.section == 'work' %} aria-current="page"{% endif %}>Our work and impact</a>
       </nav>
     </div>
   </header>
