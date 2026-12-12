@@ -596,3 +596,12 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .family-panel .spot { width: 3.6rem; }
 @media (max-width: 34rem) { .family-cards { gap: .65rem; } .prose .family-card { padding: .8rem .55rem .9rem; } .family-card-text small { font-size: .82rem; } }
 @media print { .family-chooser { display: none; } .family-panel { display: block !important; } }
+
+/* Pupils: easy-read list, one idea per line with a picture. */
+.prose .easy-read { display: grid; gap: .65rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.prose .easy-read li { display: grid; grid-template-columns: 5.5rem 1fr; align-items: center; gap: 1rem; margin: 0; padding: .7rem 1rem .7rem .7rem; border: 1px solid #ddd0ea; border-radius: .9rem; background: #f8f4fc; font-size: clamp(1.1rem, 1.9vw, 1.25rem); line-height: 1.45; }
+.prose .easy-read li::before { content: none; }
+.easy-read-icon { width: 5.5rem; height: auto; aspect-ratio: 4 / 3; padding: .25rem; border-radius: .65rem; background: #fff; }
+.easy-read strong { color: #2a1f3a; }
+@media (max-width: 34rem) { .prose .easy-read li { grid-template-columns: 4.2rem 1fr; gap: .75rem; padding: .6rem .75rem .6rem .55rem; } .easy-read-icon { width: 4.2rem; } }
+@media print { .prose .easy-read li { break-inside: avoid; } }

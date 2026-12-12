@@ -14,9 +14,18 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
 
 <section markdown="0" class="family-panel family-panel-pupils" id="for-pupils" tabindex="-1" aria-labelledby="for-pupils-heading">
   <h2 class="illustrated-heading" id="for-pupils-heading">{% include spot.html name="family-pupil" %}For pupils</h2>
-  <p>A researcher might invite you to try an activity or share your views. You can ask them to show you what would happen and talk it through with someone you trust.</p>
-  <p><strong>You can say yes or no, ask for a break, or stop.</strong> You can change your mind at any time. Use speech, signs, gestures, pictures or a device.</p>
-  <p>You can ask researchers to share what they find out in a way that works for you.</p>
+  <ul class="easy-read" role="list">
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-ask"/></svg><span>A researcher might ask you to <strong>try an activity</strong> or <strong>tell them what you think</strong>.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-show"/></svg><span>You can ask them to <strong>show you</strong> what will happen first.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-trust"/></svg><span>You can <strong>talk about it</strong> with someone you trust.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-yes"/></svg><span>You can say <strong>yes</strong>.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-no"/></svg><span>You can say <strong>no</strong>. Saying no is OK.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-break"/></svg><span>You can ask for a <strong>break</strong>.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-stop"/></svg><span>You can <strong>stop</strong> at any time. You can <strong>change your mind</strong>.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-ways"/></svg><span>Tell people <strong>your way</strong>: talking, signing, pointing, pictures or your device.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#er-same"/></svg><span>Your <strong>lessons and support stay the same</strong>, whatever you choose.</span></li>
+    <li><svg class="easy-read-icon" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#findings-board"/></svg><span>You can ask researchers to <strong>tell you what they found out</strong>, in a way that works for you.</span></li>
+  </ul>
 </section>
 
 <section markdown="0" class="family-panel family-panel-carers" id="your-child" tabindex="-1" aria-labelledby="your-child-heading">
