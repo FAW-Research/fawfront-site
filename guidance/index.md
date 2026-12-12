@@ -14,7 +14,7 @@ description: Start with the school’s Research Handbook and guidance for planni
 <section markdown="0" class="guidance-resources" aria-labelledby="school-guidance">
   {% if site.data.research.handbook %}
   <div class="resource-card handbook-feature">
-    <a class="handbook-cover" href="{{ site.data.research.handbook | relative_url | escape }}" data-pdf-title="Research Handbook" aria-label="View the Research Handbook as a PDF">{% include spot.html name="garden-grown" %}</a>
+    <a class="handbook-cover" href="{{ site.data.research.handbook | relative_url | escape }}" data-pdf-title="Research Handbook" target="_blank" rel="noopener" aria-label="View the Research Handbook as a PDF (opens in a new tab)">{% include spot.html name="garden-grown" %}</a>
     <div><strong>Research Handbook</strong><small>Version {{ site.data.research.handbook_version }} · School guidance on responsibilities, project review, participation and sharing findings.</small>
       {% include document-actions.html title="Research Handbook" pdf=site.data.research.handbook pdf_download=site.data.research.handbook_download version=site.data.research.handbook_version %}
     </div>
