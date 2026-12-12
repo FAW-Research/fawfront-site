@@ -62,3 +62,11 @@ function showFamilySection() {
 
 window.addEventListener("hashchange", showFamilySection);
 showFamilySection();
+
+// Close the Guidance menu with Escape or a click elsewhere.
+for (const group of document.querySelectorAll(".nav-group")) {
+  document.addEventListener("click", event => { if (!group.contains(event.target)) group.open = false; });
+  group.addEventListener("keydown", event => {
+    if (event.key === "Escape" && group.open) { group.open = false; group.querySelector("summary").focus(); }
+  });
+}
