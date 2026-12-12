@@ -24,14 +24,16 @@ h1, h2 { text-wrap: balance; }
 .site-header { border-bottom: 1px solid var(--border); }
 .header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
 .header-inner { min-height: 5rem; padding-block: .8rem; }
-.brand { display: flex; align-items: center; flex: none; gap: .9rem; color: var(--ink); text-decoration: none; }
+.site-header .header-inner { flex-direction: column; align-items: flex-start; gap: .55rem; padding-block: 1rem .35rem; }
+.brand { display: flex; align-items: center; flex: none; gap: 1.15rem; color: var(--ink); text-decoration: none; }
 .brand img { width: 7.4rem; }
 .brand-name { padding-left: .9rem; border-left: 1px solid var(--border); font: 700 1.52rem/1 var(--display); letter-spacing: -.06em; }
 .brand-name span { color: var(--green); }
-.brand-text { display: flex; flex-direction: column; gap: .3rem; padding-left: .9rem; border-left: 1px solid var(--border); }
+.brand-text { display: block; max-width: 40rem; padding: .3rem 0 .3rem 1.15rem; border-left: 1px solid var(--border); line-height: 1.12; text-wrap: balance; }
 .brand-text .brand-name { padding-left: 0; border-left: 0; }
-.brand-tagline { color: var(--green); font-size: .66rem; font-weight: 700; letter-spacing: .1em; line-height: 1.25; text-transform: uppercase; max-width: 15rem; }
-.site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.2rem; }
+.brand-name .brand-colon { margin-right: .4rem; color: var(--green); letter-spacing: 0; }
+.brand-tagline { color: var(--green); font: 400 1.08rem/1.2 var(--display); letter-spacing: -.01em; }
+.site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: 0 1.6rem; width: 100%; border-top: 1px solid var(--border); padding-top: .15rem; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); font-size: .88rem; font-weight: 700; text-decoration: none; }
 .site-header nav a:is(:hover,[aria-current]) { text-decoration: underline; text-decoration-color: #7a9b6e; text-decoration-thickness: .12em; }
 
@@ -414,7 +416,8 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .grove-guides { grid-template-columns: minmax(0, 1fr); }
   .grove-guide { grid-template-columns: clamp(5rem, 24vw, 10rem) minmax(0, 1fr) auto; }
   .header-inner { align-items: flex-start; flex-direction: column; gap: .35rem; padding-block: .75rem .35rem; }
-  .site-header nav { gap: 0 1rem; }
+  .site-header .header-inner { padding-block: .75rem .2rem; }
+  .site-header nav { gap: 0 1.1rem; }
   .page-body { grid-template-columns: 1fr; gap: 1.7rem; }
   .contact-right { display: none; }
   .contact-below { display: inline; }
@@ -424,6 +427,9 @@ html { scroll-padding-block: 1rem 4.75rem; }
   .wrap { width: calc(100% - 2rem); }
   .brand img { width: 6.35rem; }
   .brand-name { font-size: 1.34rem; }
+  .brand { gap: .85rem; }
+  .brand-text { max-width: 14.5rem; padding-left: .85rem; }
+  .brand-tagline { font-size: .98rem; }
   .site-header nav a { font-size: .83rem; }
   .hero { padding-block: 2.25rem 2rem; }
   .hero h1 { font-size: clamp(2.3rem, 9vw, 3.5rem); letter-spacing: -.068em; }
