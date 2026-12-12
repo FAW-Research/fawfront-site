@@ -21,4 +21,4 @@ We will review this statement by December 2027, or sooner if the website changes
 
 ## Reporting an unresolved problem
 
-If you are dissatisfied with the school’s response, the [Equality Advisory and Support Service](https://www.equalityadvisoryservice.com/) can advise you. You can also read [government guidance on reporting an accessibility problem](https://www.gov.uk/reporting-accessibility-problem-public-sector-website).
+If you are dissatisfied with the school’s response, the [Equality Advisory and Support Service{% include new-tab.html %}](https://www.equalityadvisoryservice.com/){:target="_blank" rel="noopener"} can advise you. You can also read [government guidance on reporting an accessibility problem{% include new-tab.html %}](https://www.gov.uk/reporting-accessibility-problem-public-sector-website){:target="_blank" rel="noopener"}.

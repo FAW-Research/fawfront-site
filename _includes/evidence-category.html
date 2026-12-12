@@ -11,13 +11,13 @@
         <img class="evidence-flag" src="{{ place.image | relative_url | escape }}" width="96" height="76" loading="lazy" alt="">
       {% endif %}
       <div>
-        <a class="evidence-link" href="{{ resource.url | escape }}">{{ resource.title | escape }}</a>
+        <a class="evidence-link" href="{{ resource.url | escape }}" target="_blank" rel="noopener">{{ resource.title | escape }}{% include new-tab.html %}</a>
         <span class="evidence-source">{% if resource.source %}{{ resource.source | escape }}{% else %}{{ place.label | escape }}{% endif %}</span>
         <p>{{ resource.description | escape }}</p>
       </div>
     </li>
     {% endfor %}
   </ul>
-  {% if category.more_url %}<p><a href="{{ category.more_url | escape }}">{{ category.more_label | escape }}</a></p>{% endif %}
+  {% if category.more_url %}<p><a href="{{ category.more_url | escape }}" target="_blank" rel="noopener">{{ category.more_label | escape }}{% include new-tab.html %}</a></p>{% endif %}
   <p class="evidence-return"><a href="#research-evidence">Return to the research tree</a></p>
 </div>

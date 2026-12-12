@@ -13,6 +13,8 @@ class Page(HTMLParser):
         self.references = []
         self.links = []
         self.pdf_views = []
+        self.external = []
+        self.open_link = None
         self.feed(path.read_text(encoding="utf-8"))
         self.close()
 
@@ -27,6 +29,17 @@ class Page(HTMLParser):
             self.links.append((attrs["href"], (attrs.get("class") or "").split()))
             if "data-pdf-title" in attrs:
                 self.pdf_views.append(attrs)
+            if attrs["href"].startswith(("http://", "https://")):
+                self.open_link = dict(attrs, text="")
+                self.external.append(self.open_link)
+
+    def handle_data(self, data):
+        if self.open_link is not None:
+            self.open_link["text"] += data
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.open_link = None
 
 
 def check(root, base):
@@ -43,6 +56,10 @@ def check(root, base):
         for view in page.pdf_views:
             require("download" not in view and view.get("target") == "_blank" and "new tab" in view.get("aria-label", ""),
                     f"{route} should open the PDF in a new tab and say so: {view['href']}")
+        for link in page.external:
+            name = link.get("aria-label") or link["text"]
+            require(link.get("target") == "_blank" and "noopener" in link.get("rel", "") and "new tab" in name,
+                    f"{route} should open this outside link in a new tab and say so: {link['href']}")
         for anchor, count in page.ids.items():
             require(count == 1, f"{route} has duplicate id {anchor}")
         for tag, reference in page.references:

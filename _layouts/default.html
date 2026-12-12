@@ -63,7 +63,7 @@
         <a href="{{ '/about/' | relative_url }}#contact">Contact us</a>
         <a href="{{ '/privacy/' | relative_url }}"{% if page.section == 'privacy' %} aria-current="page"{% endif %}>Privacy notice</a>
         <a href="{{ '/accessibility/' | relative_url }}"{% if page.section == 'accessibility' %} aria-current="page"{% endif %}>Accessibility statement</a>
-        <a href="{{ site.data.research.school_url }}">Five Acre Wood School {% include arrow.html dir="up-right" %}</a>
+        <a href="{{ site.data.research.school_url }}" target="_blank" rel="noopener">Five Acre Wood School{% include new-tab.html %} {% include arrow.html dir="up-right" %}</a>
       </div>
     </div>
     <a class="to-top is-hidden" href="#top"><span aria-hidden="true">{% include arrow.html dir="up" %}</span><span class="to-top-label">Back to top</span></a>

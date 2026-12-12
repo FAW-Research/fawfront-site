@@ -38,7 +38,7 @@ If the task changes a core feature intentionally, describe the new behaviour and
 | Public notices | `privacy/index.md` and `accessibility/index.md`. Update them when actual data handling, accessibility findings or contact arrangements change. |
 | Shared layout and interactions | `_layouts/content.html`, `assets/site.css` and `assets/site.js`. The homepage artwork and its clickable outlines are paired with `_includes/grove-shapes.html`. Shared icons are symbols in `_includes/woodland-symbols.html`. Changes here can affect several pages. The layout adds `?v=` and the build time to the CSS and JavaScript links, so visitors get the new styles after each publish. Keep that pattern if you add another stylesheet or script. |
 
-Page files start with settings between two lines of `---`. Preserve those lines and the existing `layout`, `section` and pathway settings. The useful settings are `title`, `description` (the coloured introduction), `motto`, `page_icon` (a symbol name from `_includes/woodland-symbols.html`), `back_label` (how other pages name this one in their back link) and, for a page that sits under another, `parent_url` and `parent_label`. In YAML data files, match the surrounding indentation using spaces. Use the existing Liquid `relative_url` pattern for internal page and asset links so they also work at GitHub’s project address.
+Page files start with settings between two lines of `---`. Preserve those lines and the existing `layout`, `section` and pathway settings. The useful settings are `title`, `description` (the coloured introduction), `motto`, `page_icon` (a symbol name from `_includes/woodland-symbols.html`), `back_label` (how other pages name this one in their back link) and, for a page that sits under another, `parent_url` and `parent_label`. In YAML data files, match the surrounding indentation using spaces. Use the existing Liquid `relative_url` pattern for internal page and asset links so they also work at GitHub’s project address. Links to other websites open in a new tab: see **Links** under [Settled decisions](#settled-decisions).
 
 ## Common updates
 
@@ -92,7 +92,7 @@ The Unit made these decisions on 12 December 2026. Keep them unless the Unit cha
 - **Governance groups.** Each group has its own page under **Research governance**. Do not name members on the site for now. The handbook keeps its named contact.
 - **Pupils, families and carers.** Keep it as one page with its **Who is this for?** chooser. Consent is the formal permission. Parents and carers can decline for themselves and their child with no effect on the child's education or support.
 - **Navigation.** **Guidance and resources** is a menu with an icon and a one-line description per item. Its first two items go straight to **School guidance and downloads** and the **Research evidence tree**. Each has its own page; the Guidance page itself only introduces them, so the content is not repeated. **Our other sites** is one header item that opens a page of tiles. **Our work and impact** is always shown.
-- **Links.** Form links, **View PDF** and links to other websites open in a new tab and say so.
+- **Links.** Every link to another website, every form link and **View PDF** open in a new tab, so The FAWfront stays open, and say so to screen readers. In a page, write an outside link as `[link text{% include new-tab.html %}](https://example.org/){:target="_blank" rel="noopener"}`. In HTML, add `target="_blank" rel="noopener"` and `{% include new-tab.html %}` inside the link. The site checker fails if an outside link misses either.
 - **Research tree.** List only resources run by public bodies, universities, scholarly societies or verified nonprofits, with the evidence in `publisher_source`.
 - **Wording.** The header reads "The FAWfront: Research, Innovation & Evidence into Practice". The homepage heading is "Where ideas grow into better practice". The motto is "Rooted in Five Acre Wood. At the forefront of practice."
 
@@ -119,7 +119,7 @@ python3 _checks/check_site.py _site
 bundle exec jekyll serve
 ```
 
-Open the local address printed by Jekyll. The checker reads the built HTML and reports broken local destinations, assets, section links, missing core navigation, and View PDF links that do not open in a new tab. External links, permissions, form delivery and interactive or visual behaviour need the hands-on checks above. An automated accessibility check (such as axe, for WCAG 2.2 AA) and a run at phone, tablet and desktop widths are worth doing after a change to shared layout or styles. In the pull request, record what was tested, the outcome and anything still awaiting a real account, URL or device.
+Open the local address printed by Jekyll. The checker reads the built HTML and reports broken local destinations, assets, section links, missing core navigation, and View PDF or outside links that do not open in a new tab and say so. Whether outside links still work, permissions, form delivery and interactive or visual behaviour need the hands-on checks above. An automated accessibility check (such as axe, for WCAG 2.2 AA) and a run at phone, tablet and desktop widths are worth doing after a change to shared layout or styles. In the pull request, record what was tested, the outcome and anything still awaiting a real account, URL or device.
 
 ## Publishing and recovering a change
 
