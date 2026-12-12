@@ -23,10 +23,10 @@ If you are taking part in a study, its participant information sheet explains ho
 
 ## How long we keep your information
 
-We keep applications, supporting documents and decision records in line with the school’s records retention policy, then delete them securely. Ask [the Research Unit](mailto:{{ site.data.research.email }}) if you would like to know the period that applies to your records.
+We keep applications, supporting documents and decision records in line with the school’s records retention policy, then delete them securely. Ask the Research Unit ({% include email-address.html %}) if you would like to know the period that applies to your records.
 
 ## Your information and your rights
 
-Five Acre Wood School is the controller for personal information it holds about school research applications. For a question about your application, email [the Research Unit](mailto:{{ site.data.research.email }}). To discuss a privacy concern, call [{{ site.data.research.school_phone }}]({{ site.data.research.school_phone_link }}) and ask for the school’s Data Protection Officer. You can find the current school notices and guidance on requesting your personal information on the [school’s data protection page](https://www.fiveacrewood.co.uk/general-data-protection-regulation-gdpr/).
+Five Acre Wood School is the controller for personal information it holds about school research applications. For a question about your application, email the Research Unit at {% include email-address.html %}. To discuss a privacy concern, call [{{ site.data.research.school_phone }}]({{ site.data.research.school_phone_link }}) and ask for the school’s Data Protection Officer. You can find the current school notices and guidance on requesting your personal information on the [school’s data protection page](https://www.fiveacrewood.co.uk/general-data-protection-regulation-gdpr/).
 
 You can raise a concern with the school or [make a complaint to the Information Commissioner’s Office](https://ico.org.uk/make-a-complaint/).

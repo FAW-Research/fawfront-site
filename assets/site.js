@@ -118,7 +118,7 @@ for (const button of document.querySelectorAll(".copy-email")) {
   button.hidden = false;
   const status = button.parentElement.querySelector(".copy-status");
   button.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(button.dataset.email); status.textContent = "Copied"; }
+    try { await navigator.clipboard.writeText(button.dataset.email); status.textContent = "Address copied"; }
     catch (error) { status.textContent = "Select the address to copy it"; }
     setTimeout(() => { status.textContent = ""; }, 4000);
   });

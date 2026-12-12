@@ -33,7 +33,6 @@ The Research Unit helps staff investigate questions from their practice and shar
       <li><strong>Researchers</strong> with a question we could explore together: tell us about your interests and what you’d like to contribute.</li>
       <li><strong>Pupils and families</strong> with something for the school to investigate. You can also speak to a member of staff.</li>
     </ul>
-    <a class="primary-link" href="mailto:{{ site.data.research.email }}">Email the Research Unit</a>
     <p class="work-application">Ready to propose a study? <a href="{{ '/external-researchers/' | relative_url }}">Read how to apply as an external researcher</a>.</p>
   </div>
 </section>

@@ -288,7 +288,7 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .family-ideas { display: flex; align-items: center; gap: .8rem; margin-top: 1.8rem; padding: .8rem 1rem; border: 1px solid #d7dec8; border-radius: .9rem; background: var(--cream); }
 .family-ideas .spot { flex: none; width: 3rem; }
 .email-address { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; overflow-wrap: anywhere; }
-.email-address a { font-weight: 700; }
+.email-text { font-weight: 700; color: var(--green); user-select: all; }
 .copy-email { min-height: 2.75rem; padding: .3rem .75rem; border: 1px solid var(--green); border-radius: .45rem; background: #fff; color: var(--green); font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
 .copy-email:is(:hover,:focus-visible) { background: #e6f0df; }
 .copy-status { color: var(--green); font-size: .88rem; font-weight: 700; }

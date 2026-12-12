@@ -22,6 +22,6 @@ If your university leads the study, follow the external route and obtain the req
 
 <h2 class="illustrated-heading">{% include spot.html name="voices" %}What if we’re leading it together?</h2>
 
-If leadership is shared or unclear, [ask the Research Unit which route to use](mailto:{{ site.data.research.email }}?subject=Choosing%20a%20research%20route) before completing either form. You can also ask if you are unsure how to register an externally led evaluation. Tell us who is involved and what you plan to do at the school.
+If leadership is shared or unclear, ask the Research Unit which route to use before completing either form. Email {% include email-address.html %}. You can also ask if you are unsure how to register an externally led evaluation. Tell us who is involved and what you plan to do at the school.
 
 If you are carrying out routine classroom monitoring as part of your usual teaching, continue to follow the school’s existing procedures.
