@@ -19,13 +19,20 @@
   {% if site.data.research.preview %}<div class="preview-banner">Design preview · Application forms are being finalised</div>{% endif %}
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="The FAWfront: Research, Innovation &amp; Evidence into Practice (home)">
-        <img src="{{ '/assets/five-acre-wood.webp' | relative_url }}" width="288" height="98" alt="">
-        <span class="brand-text">
-          <span class="brand-name">The FAW<span>front</span><span class="brand-colon">:</span></span>
-          <span class="brand-tagline">Research, Innovation &amp; Evidence into Practice</span>
-        </span>
-      </a>
+      <div class="header-top">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="The FAWfront: Research, Innovation &amp; Evidence into Practice (home)">
+          <img src="{{ '/assets/five-acre-wood.webp' | relative_url }}" width="288" height="98" alt="">
+          <span class="brand-text">
+            <span class="brand-name">The FAW<span>front</span><span class="brand-colon">:</span></span>
+            <span class="brand-tagline">Research, Innovation &amp; Evidence into Practice</span>
+          </span>
+        </a>
+        {% if site.data.research.other_sites.size > 0 %}<nav class="other-sites" aria-label="Other Five Acre Wood websites">
+          <a class="other-sites-label" href="{{ '/our-other-sites/' | relative_url }}"{% if page.section == 'others' %} aria-current="page"{% endif %}>Our other sites</a>
+          {% for other in site.data.research.other_sites %}<a href="{{ other.url | escape }}" target="_blank" rel="noopener">{{ other.name }}<span class="visually-hidden"> (opens in a new tab)</span> {% include arrow.html dir="up-right" %}</a>
+          {% endfor %}
+        </nav>{% endif %}
+      </div>
       <nav aria-label="Main navigation">
         <a class="nav-external" href="{{ '/external-researchers/' | relative_url }}"{% if page.section == 'external' %} aria-current="page"{% endif %}>External researchers</a>
         <a class="nav-hub" href="{{ '/about/' | relative_url }}"{% if page.section == 'about' %} aria-current="page"{% endif %}>The FAWfront</a>
