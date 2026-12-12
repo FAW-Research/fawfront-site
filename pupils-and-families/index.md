@@ -30,8 +30,8 @@ description: Taking part in research at Five Acre Wood is voluntary. Pupils rece
   <p>Research uses three words for this. Consent is the formal, legal permission. Assent and dissent are about your child’s own wishes, and they are respected even after consent has been given.</p>
   <dl class="family-terms">
     <dt>Consent</dt><dd>The formal, legal permission for someone to take part. It must be informed and freely given. Usually a parent or carer gives consent for their child. Some young people can give their own consent, for example many young people aged 16 or over. The researcher explains whose consent is needed. A young person who can give their own consent can also say no, without pressure and without giving a reason.</dd>
-    <dt>Assent</dt><dd>Your child shows they want to join in, perhaps by signing “yes”. The researcher should check throughout, even when you have agreed. Silence alone cannot show assent.</dd>
-    <dt>Dissent</dt><dd>Your child shows they want to decline or stop. If their wishes are unclear, the researcher pauses and checks. If your child declines or uncertainty continues, the activity stops.</dd>
+    <dt>Assent</dt><dd>Your child shows they want to join in, in the way they usually communicate. For example, they might say “yes”, sign, point to a symbol or use their communication device, smile, reach for the materials or join in readily. The researcher should check throughout, even when you have agreed. Silence alone cannot show assent.</dd>
+    <dt>Dissent</dt><dd>Your child shows they want to decline or stop. For example, they might say “no” or “stop”, sign or use a symbol for “finished”, push the materials away, turn or move away, look upset or uncomfortable, or seem less engaged than usual. If their wishes are unclear, the researcher pauses and checks. If your child declines or uncertainty continues, the activity stops.</dd>
   </dl>
 </section>
 
