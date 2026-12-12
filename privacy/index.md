@@ -4,7 +4,6 @@ title: Privacy notice
 section: privacy
 description: How your information is used when you visit The FAWfront, contact the Research Unit or apply for a project.
 ---
-<p class="notice-status">Draft for school review before launch.</p>
 
 ## Browsing this website
 
