@@ -61,7 +61,28 @@ home: true
     </a>
   </nav>
 </section>
-<section class="wrap home-resources" aria-labelledby="charter-and-resources">
-  <h2 class="home-section-title" id="charter-and-resources">Charter and resources</h2>
-  {% include resource-cards.html %}
+<section class="wrap home-explore" aria-labelledby="explore-heading">
+  <h2 class="home-section-title" id="explore-heading">Explore the FAWfront</h2>
+  <nav class="explore-cards" aria-labelledby="explore-heading">
+    <a class="explore-card explore-charter" href="{{ '/charter/' | relative_url }}">
+      <svg class="explore-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#open-charter"/></svg>
+      <span class="explore-copy"><strong>Research Culture Charter</strong><small>The shared values at the root of our research.</small></span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
+    </a>
+    <a class="explore-card explore-guidance" href="{{ '/guidance/' | relative_url }}">
+      <svg class="explore-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#guide-folder"/></svg>
+      <span class="explore-copy"><strong>Guidance and resources</strong><small>The Research Handbook and the research evidence tree.</small></span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
+    </a>
+    <a class="explore-card explore-governance" href="{{ '/research-governance/' | relative_url }}">
+      <svg class="explore-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#gov-grove"/></svg>
+      <span class="explore-copy"><strong>Research governance</strong><small>How research at the school will be overseen.</small></span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
+    </a>
+    <a class="explore-card explore-work" href="{{ '/our-work/' | relative_url }}">
+      <svg class="explore-art" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#findings-board"/></svg>
+      <span class="explore-copy"><strong>Our work and impact</strong><small>Updates, posters, papers and presentations, coming soon.</small></span>
+      <span class="guide-arrow" aria-hidden="true">{% include arrow.html dir="right" %}</span>
+    </a>
+  </nav>
 </section>

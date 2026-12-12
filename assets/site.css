@@ -224,7 +224,7 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .illustrated-heading { display: flex; align-items: center; gap: .55rem; }
 .prose h2.illustrated-heading::before { display: none; }
 .prose h3 .spot { width: 2.7rem; }
-.home-resources { padding-block: clamp(1.5rem, 3vw, 2.6rem); }
+.home-explore { padding-block: clamp(1.5rem, 3vw, 2.6rem); }
 .resource-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
 .resource-card {
   display: flex; align-items: center; gap: .85rem; min-width: 0; padding: clamp(.9rem, 2.8vw, 1.7rem);
@@ -678,3 +678,20 @@ html { scroll-padding-block: 1rem 4.75rem; }
 .work-soon-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .8rem; margin: 1.2rem 0; padding: 0; list-style: none; }
 .work-soon-list li { display: flex; flex-direction: column; align-items: center; gap: .4rem; padding: .9rem .6rem; border: 2px dashed #c9d9bf; border-radius: 1rem; background: #f6f9f1; text-align: center; font-weight: 700; color: var(--ink); }
 .work-soon-list .spot { width: 4.2rem; height: auto; }
+
+/* Homepage: Explore the FAWfront cards. */
+.explore-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.75rem, 1.5vw, 1.1rem); }
+.explore-card { --guide-arrow-bg: #fff; position: relative; display: flex; flex-direction: column; gap: .55rem; padding: 1.1rem 1.1rem 1.2rem; border: 1px solid var(--explore-line); border-radius: 1rem; background: var(--explore-bg); color: var(--ink); text-decoration: none; }
+.explore-charter { --explore-line: #cfdbb9; --explore-bg: #eff4e4; }
+.explore-guidance { --explore-line: #e4d4ae; --explore-bg: #faf1dc; }
+.explore-governance { --explore-line: #b9d6e2; --explore-bg: #e9f4f9; }
+.explore-work { --explore-line: #dccbe6; --explore-bg: #f4eefa; }
+.explore-art { width: 4.6rem; height: auto; }
+.explore-copy strong { display: block; font: 700 clamp(1.12rem, 1.6vw, 1.3rem)/1.18 var(--display); }
+.explore-copy small { display: block; margin-top: .35rem; color: var(--muted); font-size: .93rem; line-height: 1.42; }
+.explore-card .guide-arrow { margin-top: auto; }
+.explore-card:is(:hover, :focus-visible) { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.explore-card:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .18em; }
+@media (prefers-reduced-motion: no-preference) { .explore-art { transition: transform .18s ease-out; } .explore-card:is(:hover, :focus-visible) .explore-art { transform: translateY(-2px); } }
+@media (max-width: 62rem) { .explore-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { .explore-card { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr) auto; align-items: center; gap: .8rem; padding: .85rem .9rem; } .explore-cards { grid-template-columns: 1fr; } .explore-art { width: 3.6rem; } .explore-card .guide-arrow { margin: 0; } }
