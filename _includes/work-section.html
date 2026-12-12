@@ -1,0 +1,21 @@
+{% capture cards %}
+  {% for item in items %}
+    {% assign kind = item.kind | default: 'Project update' %}
+    {% assign primary = site.data.work_sections | where: 'kind', kind | first %}
+    {% assign fallback = primary.id | default: 'news' | split: ',' %}
+    {% assign sections = item.sections | default: fallback %}
+    {% if group.id == 'impact' %}
+      {% assign outcome = item.impact | default: '' | strip %}
+      {% if outcome != '' %}{% include work-list-item.html %}{% endif %}
+    {% elsif sections contains group.id %}
+      {% include work-list-item.html %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% assign cards = cards | strip %}
+{% if cards != '' %}
+<section class="work-section" aria-labelledby="work-{{ group.id }}">
+  <h2 class="illustrated-heading" id="work-{{ group.id }}"><svg class="spot" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#{{ group.icon }}"/></svg>{{ group.title | escape }}</h2>
+  <ul class="work-list">{{ cards }}</ul>
+</section>
+{% endif %}

@@ -1,0 +1,44 @@
+---
+layout: content
+title: Key information for pupils, families and carers
+section: community
+description: Taking part in research at Five Acre Wood is voluntary. Pupils receive their usual teaching and support whatever they or their families decide.
+---
+<nav markdown="0" class="family-navigation" aria-label="On this page">
+  <a href="#for-pupils">For pupils</a>
+  <a href="#your-child">For parents and carers</a>
+</nav>
+
+<section markdown="0" aria-labelledby="for-pupils">
+  <h2 class="illustrated-heading" id="for-pupils" tabindex="-1">{% include spot.html name="voices" %}For pupils</h2>
+  <p>A researcher might invite you to try an activity or share your views. You can ask them to show you what would happen and talk it through with someone you trust.</p>
+  <p><strong>You can say yes or no, ask for a break, or stop.</strong> You can change your mind at any time. Use speech, signs, gestures, pictures or a device.</p>
+  <p>You can ask researchers to share what they find out in a way that works for you.</p>
+</section>
+
+<section markdown="0" aria-labelledby="your-child">
+  <h2 class="illustrated-heading" id="your-child" tabindex="-1">{% include spot.html name="open-charter" %}For parents and carers</h2>
+  <p><strong>You are under no pressure to give permission for your child to take part.</strong> You can decline without giving a reason.</p>
+  <p>Before asking for a decision, the researcher should give you and your child accessible information covering these points.</p>
+  <ul>
+    <li>Why your child is being invited, what they would do, with whom, for how long, and any possible benefits or risks.</li>
+    <li>What information would be collected, who could see it and what happens to it if your child stops.</li>
+    <li>Who to contact with questions or concerns, and how you can hear about the findings.</li>
+  </ul>
+  <p>You should have time to discuss the invitation, ask questions and get answers <strong>before you decide</strong>.</p>
+  <h3>How is my child’s choice respected?</h3>
+  <dl class="family-terms">
+    <dt>Consent</dt><dd>An informed, freely made decision to take part. The researcher explains whose consent is needed, including when your child can give their own.</dd>
+    <dt>Assent</dt><dd>Your child shows they want to join in, perhaps by signing “yes”. The researcher should check throughout, even when you have agreed. Silence alone cannot show assent.</dd>
+    <dt>Dissent</dt><dd>Your child shows they want to decline or stop. If their wishes are unclear, the researcher pauses and checks. If your child declines or uncertainty continues, the activity stops.</dd>
+  </dl>
+</section>
+
+<section markdown="0" class="work-with-us family-ideas" id="suggest-a-question" tabindex="-1" aria-labelledby="question-heading">
+  {% include spot.html name="message-flower" %}
+  <div>
+    <h2 id="question-heading">Suggest a research question</h2>
+    <p>Pupils and families can suggest something for the school to investigate. Speak to a member of staff or email <a href="mailto:{{ site.data.research.email }}?subject=A%20question%20for%20the%20Research%20Unit">{{ site.data.research.email }}</a>.</p>
+    {% if site.work.size > 0 %}<p><a href="{{ '/our-work/' | relative_url }}">Read the school’s research updates and findings</a></p>{% endif %}
+  </div>
+</section>

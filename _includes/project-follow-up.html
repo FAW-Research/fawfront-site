@@ -1,0 +1,43 @@
+<section class="stage-panel" id="during-project" tabindex="-1" aria-labelledby="during-project-heading">
+<section class="during-intro">
+  <div>
+    <h2 id="during-project-heading">During the project</h2>
+    <p>Follow the approved project plan. Use the amendment form for a planned change or significant delay. Use the incident and deviation report for an unexpected event, suspected breach, complaint or departure from the plan.</p>
+  </div>
+  <img src="{{ '/assets/working-together.webp' | relative_url }}" alt="" width="520" height="347" loading="lazy">
+</section>
+<h3 class="illustrated-heading">{% include spot.html name="amend-pencil" %}Request a change or report a significant delay</h3>
+<p>Notify your named FAW contact and the Research Unit promptly. Complete and submit the amendment form, explaining what needs to change, why and who it affects. Follow FAW’s instructions about pausing activity and obtain any required approval before making the change.</p>
+{% include form-action.html url=site.data.research.amendment_form label="Project amendment form" action="Complete the amendment form" %}
+<h3 class="illustrated-heading">{% include spot.html name="alert-bell" %}Report an incident, complaint or deviation</h3>
+<p>Follow the relevant school safeguarding, data protection or complaints procedure immediately. Notify your named FAW contact promptly and submit the incident and deviation report to the Research Unit. Give the reference for any separate confidential report. Leave out names and other details that could identify the people affected.{% if page.section == 'external' %} Follow your institution’s reporting procedures too.{% endif %}</p>
+{% include form-action.html url=site.data.research.incident_form label="Incident and deviation report" action="Complete the incident and deviation report" %}
+</section>
+
+<section class="stage-panel" id="project-closure" tabindex="-1" aria-labelledby="project-closure-heading">
+<h2 id="project-closure-heading" class="illustrated-heading">{% include spot.html name="garden-return" %}At closure · Complete the closure form and share your findings</h2>
+<p>If you registered a project with the Research Unit, <strong>submit the closure form when the school’s involvement ends</strong>. Use the form in any of these situations.</p>
+<ul class="closure-statuses">
+  <li><strong>Completed.</strong> You finished the work at Five Acre Wood as planned.</li>
+  <li><strong>Continuing elsewhere.</strong> The school’s part is finished. Submit the form now, even if the wider study is still running.</li>
+  <li><strong>Ended early.</strong> Work began at the school and stopped before you could finish what you had planned.</li>
+  <li><strong>Did not begin.</strong> You registered the project and now know that the planned work at the school will not take place.</li>
+</ul>
+{% include form-action.html url=site.data.research.closure_form label="Project closure form" action="Complete the closure form" %}
+<h3>What to include in the closure form</h3>
+<div class="closure-list">
+  <details>
+    <summary>{% include spot.html name="findings-board" %}What should I share with the school?</summary>
+    <p>Give the school a plain-language summary of what you did, what you found and what the findings mean. Include limitations and any negative or inconclusive findings. If analysis is ongoing, give a date for the full summary.</p>
+    <p>If the work ended early, explain why and what arrangements you made for anyone affected. If it never started, record that in the form.</p>
+  </details>
+  <details>
+    <summary>{% include spot.html name="voices" %}What feedback have participants received?</summary>
+    <p>Say who received feedback, when you shared it and how you made it accessible. If feedback is planned, name the person responsible and give the expected date. If feedback is not feasible, briefly explain why.</p>
+  </details>
+  <details>
+    <summary>{% include spot.html name="field-handbook" %}Which reports or tasks are still due?</summary>
+    <p>Share any final report, dissertation or publication you have permission to give the school. For each task still to do, such as sending a report or ending access to school data, say who will do it and by when.</p>
+  </details>
+</div>
+</section>

@@ -1,0 +1,20 @@
+preview: false
+email: research@five-acre.kent.sch.uk
+school_url: https://www.fiveacrewood.co.uk/
+external_part_1:
+external_upload_url:
+staff_part_1:
+staff_part_2:
+handbook: /assets/research-handbook.pdf
+handbook_version: "1.2"
+consent_guidance:
+amendment_form:
+incident_form:
+closure_form:
+research_strategy:
+# Optional direct download URLs when an external host uses a separate viewer.
+handbook_download:
+research_strategy_download:
+consent_guidance_download:
+school_phone: "01622 743925"
+school_phone_link: "tel:01622743925"

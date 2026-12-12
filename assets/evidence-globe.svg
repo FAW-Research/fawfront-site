@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 76" width="96" height="76">
+  <defs><clipPath id="ocean"><circle cx="45" cy="32" r="23"/></clipPath></defs>
+  <path d="M65 10A30 30 0 0 1 29 58" fill="none" stroke="#86623e" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M45 62v5m-12 1q11-4 24 0" fill="none" stroke="#725337" stroke-linecap="round" stroke-width="4"/>
+  <g clip-path="url(#ocean)">
+    <circle cx="45" cy="32" r="23" fill="#8cc8dc"/>
+    <path d="M22 23l7-9 11-2 3 4-6 4-1 6-5 1 1 5-4 1-7-6z M32 32l9 2 4 6-5 6-3 7-3-4 1-7-4-5z" fill="#4f9664"/>
+    <path d="M45 17l6-6 12 2 7 9-5 3-4-2-3 5-5-4-5 1-3-2 4-3z M47 28l9-1 6 6-4 3-2 7-4 1-4-9z" fill="#609658"/>
+    <path d="M22 32q23 8 47-4M31 11q-4 27 14 44M49 9q15 21 10 42" fill="none" stroke="#306b70" stroke-width="1" opacity=".36"/>
+  </g>
+  <circle cx="45" cy="32" r="23" fill="none" stroke="#39666b" stroke-width="1.6"/>
+  <path d="M23 67Q14 65 13 58Q21 58 23 67Z" fill="#69a167"/>
+  <path d="M23 67Q24 58 31 57Q30 64 23 67Z" fill="#37774c"/>
+</svg>

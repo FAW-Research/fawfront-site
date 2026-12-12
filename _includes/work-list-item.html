@@ -1,0 +1,5 @@
+<li class="work-entry">
+  <p class="work-meta"><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%-d %B %Y' }}</time></p>
+  <h3><a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a></h3>
+  {% if group.id == 'impact' %}<p>{{ item.impact | escape }}</p>{% else %}<p>{{ item.summary | escape }}</p>{% endif %}
+</li>

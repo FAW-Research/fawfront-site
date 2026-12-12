@@ -1,0 +1,18 @@
+<section class="stage-panel" id="part-3" tabindex="-1" aria-labelledby="part-3-heading">
+<h2 id="part-3-heading" class="illustrated-heading">{% include spot.html name="garden-young" %}Step 3 · Your acceptance and FAW’s decision</h2>
+<p>The Research Unit reviews your project. An authorised FAW approver records one of the three decisions below in <strong>Part 3</strong>. We’ll tell you the outcome and explain any action you need to take.</p>
+<dl class="decisions">
+  <div><dt>{% include spot.html name="flower-approved" %}Approved</dt><dd>Once FAW’s authorised approver signs the approval, check the start date recorded in it. Wait until that date before recruiting participants, collecting data, {% if page.section == 'external' %}accessing FAW-held information{% else %}using existing information for a new project purpose{% endif %} or starting other project activity.</dd></div>
+  <div><dt>{% include spot.html name="flower-action" %}Further information or action required</dt><dd>Provide the information or complete the actions FAW requests by the agreed deadlines. Before starting, wait for FAW to issue a revised, signed approval and for the authorised start date to arrive.</dd></div>
+  <div><dt>{% include spot.html name="flower-stop" %}Not approved</dt><dd>Do not start the project as proposed.</dd></div>
+</dl>
+<div class="acceptance-reminder">
+  <img src="{{ '/assets/online-acceptance.svg' | relative_url }}" width="160" height="120" alt="">
+  <div>
+    <h3>Confirm your acceptance in the Part 3 form</h3>
+    <p>Once the arrangements are final, <strong>type your full name</strong> and enter the date in the acceptance section. Your typed name is your electronic signature. Use <strong>your own university, school or work account</strong> to confirm that you accept the arrangements and your responsibilities as project lead.</p>
+    {% if page.section == 'external' %}<p>If the form is open to anyone, the Research Unit will tell you how to confirm your acceptance from that account. If your university supervisor’s acceptance is required, they confirm separately using their own account.</p>{% endif %}
+    <p>FAW needs {% if page.section == 'external' %}all required acceptances{% else %}your acceptance{% endif %} before it can record an initial or revised approval.</p>
+  </div>
+</div>
+</section>
