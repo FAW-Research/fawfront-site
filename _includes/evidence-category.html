@@ -1,5 +1,6 @@
 <div class="evidence-panel" id="{{ category.id | escape }}" tabindex="-1" role="region" aria-labelledby="{{ category.id | escape }}-heading">
   <h3 class="illustrated-heading" id="{{ category.id | escape }}-heading"><svg class="spot" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#{{ category.illustration | escape }}"/></svg>{{ category.title | escape }}</h3>
+  {% if category.lead %}<p class="evidence-lead">{{ category.lead | escape }}</p>{% endif %}
   <p class="evidence-return"><a href="#research-evidence">Choose another branch</a></p>
   {% if category.intro %}<p>{{ category.intro | escape }}</p>{% endif %}
   <ul class="evidence-list" role="list">

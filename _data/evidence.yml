@@ -23,6 +23,7 @@ categories:
     branch: left
     branch_label: Education evidence
     illustration: review-glass
+    lead: "These organisations review and summarise education research. Use them to see which teaching approaches have been studied, what the findings suggest and how strong the evidence is."
     resources:
       - title: Education Endowment Foundation (EEF)
         publisher_source: https://educationendowmentfoundation.org.uk/about-us
@@ -60,6 +61,7 @@ categories:
     branch: centre
     branch_label: SEND and inclusion
     illustration: voices
+    lead: "Guidance, training and research centred on children and young people with special educational needs and disabilities. Use them for practical classroom support and to read about provision and what pupils and families experience."
     resources:
       - title: nasen (National Association for Special Educational Needs)
         publisher_source: https://nasen.org.uk/index.php/nasen-policies-and-legal
@@ -112,6 +114,7 @@ categories:
     branch: right
     branch_label: Professional learning
     illustration: field-handbook
+    lead: "Resources to help staff read, discuss and use research in their own practice. They include professional learning, short research summaries, ethical guidance for school-based research and the Precision Teaching community."
     resources:
       - title: Chartered College of Teaching
         publisher_source: https://chartered.college/
@@ -144,6 +147,7 @@ categories:
     branch: notebook
     branch_label: Research journals
     illustration: open-charter
+    lead: "Peer-reviewed journals publishing research on learning disabilities, special education and behavioural approaches to teaching. Turn to these for the full studies behind much of the guidance in the other branches."
     intro: Select a journal title to visit its official website and browse its articles. Some articles are open access. Others may require a library login or subscription.
     more_url: https://nasen.org.uk/journals
     more_label: Explore access to all three journals through nasen
