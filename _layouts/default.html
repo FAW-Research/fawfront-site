@@ -44,9 +44,11 @@
     </div>
   </header>
   <main id="main" class="{% if page.home %}home-main{% else %}content-main theme-{{ page.section }}{% endif %}" tabindex="-1">
-    {% unless page.home %}<nav class="page-tools" aria-label="Page controls">
+    {% unless page.home %}<script type="application/json" id="page-labels">{ {%- assign first = true -%}{%- assign all = site.pages | concat: site.work -%}{%- for p in all -%}{%- if p.title and p.url contains '/' and p.layout -%}{%- unless first -%},{%- endunless -%}{{ p.url | relative_url | jsonify }}:{{ p.back_label | default: p.title | jsonify }}{%- assign first = false -%}{%- endif -%}{%- endfor -%} }</script>
+    <nav class="page-tools" aria-label="Page controls">
       <div class="wrap page-tools-inner">
-        {% if page.work_entry %}<a href="{{ '/our-work/' | relative_url }}">{% include arrow.html dir="left" %} Our work and impact</a>{% elsif page.charter_branch %}<a href="{{ '/charter/' | relative_url }}#charter-branches">{% include arrow.html dir="left" %} Charter tree</a>{% else %}<a href="{{ '/' | relative_url }}">{% include arrow.html dir="left" %} Home</a>{% endif %}
+        {% if page.work_entry %}{% assign back_url = '/our-work/' %}{% assign back_text = 'Our work and impact' %}{% elsif page.charter_branch %}{% assign back_url = '/charter/#charter-branches' %}{% assign back_text = 'Charter tree' %}{% else %}{% assign back_url = '/' %}{% assign back_text = 'Home' %}{% endif %}
+        <a class="back-link" href="{{ back_url | relative_url }}">{% include arrow.html dir="left" %} <span>Back to <span class="back-link-label">{{ back_text }}</span></span></a>
       </div>
     </nav>{% endunless %}
     {{ content }}

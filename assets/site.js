@@ -70,3 +70,21 @@ for (const group of document.querySelectorAll(".nav-group")) {
     if (event.key === "Escape" && group.open) { group.open = false; group.querySelector("summary").focus(); }
   });
 }
+
+// Back link: return to the page the visitor came from on this site; otherwise keep the parent page link.
+(function () {
+  const link = document.querySelector(".back-link");
+  const data = document.getElementById("page-labels");
+  if (!link || !data || !document.referrer) return;
+  let from;
+  try { from = new URL(document.referrer); } catch (error) { return; }
+  if (from.origin !== window.location.origin || from.pathname === window.location.pathname) return;
+  const labels = JSON.parse(data.textContent);
+  const label = labels[from.pathname];
+  if (!label) return;
+  link.href = from.pathname + from.search + from.hash;
+  link.querySelector(".back-link-label").textContent = label;
+  link.addEventListener("click", event => {
+    if (window.history.length > 1) { event.preventDefault(); window.history.back(); }
+  });
+})();

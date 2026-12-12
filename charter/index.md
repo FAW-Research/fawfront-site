@@ -1,5 +1,6 @@
 ---
 layout: content
+back_label: "Charter"
 title: Five Acre Wood Research Culture Charter
 section: charter
 motto: Many branches, shared roots.
