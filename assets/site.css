@@ -28,6 +28,9 @@ h1, h2 { text-wrap: balance; }
 .brand img { width: 7.4rem; }
 .brand-name { padding-left: .9rem; border-left: 1px solid var(--border); font: 700 1.52rem/1 var(--display); letter-spacing: -.06em; }
 .brand-name span { color: var(--green); }
+.brand-text { display: flex; flex-direction: column; gap: .3rem; padding-left: .9rem; border-left: 1px solid var(--border); }
+.brand-text .brand-name { padding-left: 0; border-left: 0; }
+.brand-tagline { color: var(--green); font-size: .66rem; font-weight: 700; letter-spacing: .1em; line-height: 1.25; text-transform: uppercase; max-width: 15rem; }
 .site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.2rem; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); font-size: .88rem; font-weight: 700; text-decoration: none; }
 .site-header nav a:is(:hover,[aria-current]) { text-decoration: underline; text-decoration-color: #7a9b6e; text-decoration-thickness: .12em; }
