@@ -1,0 +1,101 @@
+<script id="preview-router">
+  const views = new Map([...document.querySelectorAll("template[data-route]")].map(
+    template => [template.dataset.route, template.content.firstElementChild]
+  ));
+  views.set("/", document.querySelector("main").cloneNode(true));
+  let currentRoute = "/";
+
+  const embeddedFiles = JSON.parse(document.getElementById("preview-files").textContent);
+  const downloadURLs = new Map();
+  function connectDocuments(main) {
+    for (const link of main.querySelectorAll("a[data-preview-file]")) {
+      const path = link.dataset.previewFile;
+      const file = embeddedFiles[path];
+      if (!downloadURLs.has(path)) {
+        try {
+          const bytes = Uint8Array.from(atob(file.bytes), char => char.charCodeAt(0));
+          downloadURLs.set(path, URL.createObjectURL(new Blob([bytes], {type: file.type})));
+        } catch {
+          downloadURLs.set(path, "data:" + file.type + ";base64," + file.bytes);
+        }
+      }
+      link.href = downloadURLs.get(path);
+      if (link.hasAttribute("download") && !link.download) link.download = path.split("/").pop();
+    }
+  }
+
+  function showPDFPage(reader, route, section) {
+    const pages = [...reader.querySelectorAll(".pdf-page")];
+    const requested = pages.find(page => page.id === section);
+    const current = requested || pages.find(page => !page.hidden) || pages[0];
+    for (const page of pages) page.hidden = page !== current;
+    const index = pages.indexOf(current);
+    const pageLink = page => "#" + route + "#" + page.id;
+    reader.querySelector("[data-pdf-jump]").value = pageLink(current);
+    for (const [selector, target] of [["[data-pdf-previous]", pages[index - 1]], ["[data-pdf-next]", pages[index + 1]]]) {
+      const link = reader.querySelector(selector);
+      link.hidden = !target;
+      if (target) link.href = pageLink(target);
+      else link.removeAttribute("href");
+    }
+  }
+
+  function showRoute(shouldFocus) {
+    const fragment = window.location.hash.slice(1);
+    if (fragment && !fragment.startsWith("/")) return;
+    const [path, section] = fragment.split("#");
+    const route = path || "/";
+    if (!views.has(route)) return;
+    if (route !== currentRoute) {
+      const page = views.get(route).cloneNode(true);
+      const previous = document.querySelector("main");
+      const back = page.querySelector(".pdf-return");
+      if (back && [...previous.querySelectorAll("a[data-pdf-title]")].some(link => link.hash.split("#")[1] === route)) {
+        back.href = "#" + currentRoute;
+        back.textContent = "Back to " + previous.querySelector("h1").textContent;
+      }
+      connectDocuments(page);
+      previous.replaceWith(page);
+      currentRoute = route;
+      document.title = page.querySelector("h1").textContent + " | The FAWfront";
+      const navRoute = route.startsWith("/our-work/") ? "/our-work/" : route.startsWith("/charter/") ? "/charter/" : route;
+      for (const link of document.querySelectorAll(".site-header nav a, .footer-links a")) {
+        if (link.hash === "#" + navRoute) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    showPathwayStage(section);
+    showEvidenceBranch(section);
+    const reader = document.querySelector("main.pdf-reader");
+    if (reader) showPDFPage(reader, route, section);
+    const prefix = "#" + route;
+    document.querySelector(".to-top").setAttribute("href", prefix + "#top");
+    document.querySelector(".skip").setAttribute("href", prefix + "#main");
+    const target = section && document.getElementById(section);
+    if (target && target.matches("a.branch-choice")) {
+      window.location.replace(target.href);
+      return;
+    }
+    if (target) {
+      if (section === "top") window.scrollTo(0, 0);
+      else target.scrollIntoView();
+      if (shouldFocus || section === "project-email") target.focus({preventScroll: true});
+    } else {
+      window.scrollTo(0, 0);
+      if (shouldFocus) document.querySelector("main").focus({preventScroll: true});
+    }
+  }
+
+  document.addEventListener("click", event => {
+    const link = event.target.closest("a[href]");
+    if (link && link.hash.startsWith("#/") && link.hash.includes("#", 1) && link.hash === window.location.hash) {
+      showRoute(true);
+    }
+  });
+  document.addEventListener("change", event => {
+    if (event.target.matches("select[data-pdf-jump]")) window.location.hash = event.target.value;
+  });
+  window.addEventListener("hashchange", () => showRoute(true));
+  connectDocuments(document.querySelector("main"));
+  showRoute(false);
+</script>

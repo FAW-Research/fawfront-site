@@ -1,0 +1,182 @@
+# Resource entries use a place for their label and flag. publisher_source records the public, university or nonprofit provider for maintainers.
+# Journal entries link to the journal homepage and name its publisher or society.
+places:
+  uk:
+    label: United Kingdom
+    image: /assets/flag-united-kingdom.svg
+  us:
+    label: United States
+    image: /assets/flag-united-states.svg
+  ireland:
+    label: Ireland
+    image: /assets/flag-ireland.svg
+  australia:
+    label: Australia
+    image: /assets/flag-australia.svg
+  international:
+    label: International
+    image: /assets/evidence-globe.svg
+
+categories:
+  - id: educational-research
+    title: Educational research and evidence
+    branch: left
+    branch_label: Education evidence
+    illustration: review-glass
+    resources:
+      - title: Education Endowment Foundation (EEF)
+        publisher_source: https://educationendowmentfoundation.org.uk/about-us
+        place: uk
+        url: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit
+        description: Compare the average impact, cost and strength of evidence for teaching approaches in the Teaching and Learning Toolkit. The EEF’s separate SEND guidance focuses on mainstream schools.
+      - title: What Works Clearinghouse (WWC)
+        publisher_source: https://ies.ed.gov/about
+        place: us
+        url: https://ies.ed.gov/ncee/wwc/PracticeGuides
+        description: Start with a classroom question. The Practice Guides explain the research behind each recommendation and use US school grades.
+      - title: Campbell Collaboration
+        publisher_source: https://www.campbellcollaboration.org/about/board/
+        place: international
+        url: https://www.campbellcollaboration.org/evidence/
+        description: Find systematic reviews and maps of the evidence on topics including education, disability and social welfare.
+      - title: Evidence for Learning
+        publisher_source: https://evidenceforlearning.org.au/about-us/who-are-we
+        place: australia
+        url: https://evidenceforlearning.org.au/
+        description: Explore teaching and early childhood toolkits alongside examples of how Australian educators use research in practice.
+      - title: Cochrane
+        publisher_source: https://www.cochrane.org/about-us/who-we-are
+        place: international
+        url: https://www.cochrane.org/
+        description: Read plain-language summaries of health research when a school question also concerns a pupil’s health or wellbeing.
+      - title: National Center for Education Research (NCER)
+        publisher_source: https://ies.ed.gov/about
+        place: us
+        url: https://ies.ed.gov/about/national-center-education-research-ncer
+        description: Explore the education research and researcher training funded by the US Institute of Education Sciences.
+
+  - id: send-and-inclusion
+    title: Special educational needs, disabilities and inclusion
+    branch: centre
+    branch_label: SEND and inclusion
+    illustration: voices
+    resources:
+      - title: nasen (National Association for Special Educational Needs)
+        publisher_source: https://nasen.org.uk/index.php/nasen-policies-and-legal
+        place: uk
+        url: https://nasen.org.uk/
+        description: Find resources and professional learning for staff supporting children and young people with special educational needs and disabilities (SEND).
+      - title: Whole School SEND
+        publisher_source: https://nasen.org.uk/page/about-whole-school-send-wss
+        place: uk
+        url: https://www.wholeschoolsend.org.uk/
+        description: Use school review guides and training materials to look at teaching, leadership and provision for pupils with SEND across a school.
+      - title: Council for Exceptional Children (CEC)
+        publisher_source: https://exceptionalchildren.org/sites/default/files/2025-08/2024%20990%20Public%20Disclosure.pdf
+        place: international
+        url: https://exceptionalchildren.org/
+        description: Explore professional standards, teaching resources and training for special educators. Many examples use North American terminology.
+      - title: IRIS Center
+        publisher_source: https://iris.peabody.vanderbilt.edu/about/
+        place: us
+        url: https://iris.peabody.vanderbilt.edu/
+        description: Work through free modules and classroom cases on teaching and supporting pupils with disabilities.
+      - title: National Center on Intensive Intervention (NCII)
+        publisher_source: https://intensiveintervention.org/about-us
+        place: us
+        url: https://intensiveintervention.org/
+        description: Find tools for tracking progress and using pupil data to adapt teaching when a learner needs more intensive support.
+      - title: National Autistic Society
+        publisher_source: https://www.autism.org.uk/legal-information/terms-and-conditions
+        place: uk
+        url: https://www.autism.org.uk/advice-and-guidance/education
+        description: Find education guidance for autistic young people and families, including how to access extra support at school.
+      - title: Council for Disabled Children
+        publisher_source: https://councilfordisabledchildren.org.uk/about-us/who-we-are
+        place: uk
+        url: https://councilfordisabledchildren.org.uk/
+        description: Explore resources on participation and SEND provision, including education, health and care plans in England.
+      - title: British Dyslexia Association
+        publisher_source: https://www.bdadyslexia.org.uk/
+        place: uk
+        url: https://www.bdadyslexia.org.uk/
+        description: Find information on dyslexia and practical guidance for learners, families and teachers.
+      - title: National Council for Special Education (NCSE)
+        publisher_source: https://www.ncse.ie/parents/frequently-asked-questions/
+        place: ireland
+        url: https://www.ncse.ie/ncse/research/research-reports/
+        description: Read Irish research reports on specialist provision and what young people with special educational needs experience when they leave school.
+
+  - id: professional-development
+    title: Evidence-informed teaching and professional development
+    branch: right
+    branch_label: Professional learning
+    illustration: field-handbook
+    resources:
+      - title: Chartered College of Teaching
+        publisher_source: https://chartered.college/
+        place: uk
+        url: https://chartered.college/
+        description: Explore professional learning and research-informed reading for teachers, including the College’s journal, Impact.
+      - title: Best Evidence in Brief
+        publisher_source: https://beibindex.wordpress.com/about/
+        place: us
+        url: https://beibindex.wordpress.com/
+        description: Read short summaries of education studies selected by the Center for Research and Reform in Education at Johns Hopkins University.
+      - title: British Educational Research Association (BERA)
+        publisher_source: https://www.bera.ac.uk/about
+        place: uk
+        url: https://www.bera.ac.uk/publications/ethicsandguidance
+        description: Use the ethical guidelines and case studies to think through decisions about involving pupils, families and colleagues in research.
+      - title: Precision Teaching Research Lab
+        publisher_source: https://www.kent.ac.uk/school-of-social-sciences/people/1682/vostanis-athanasios-thanos
+        place: uk
+        url: https://www.precisionteaching.org.uk/
+        description: Explore Dr Thanos Vostanis’s research on measuring learning and using those measurements to guide teaching. Start with the illustrated summaries of the lab’s studies.
+      - title: Standard Celeration Society (SCS)
+        publisher_source: https://projects.propublica.org/nonprofits/organizations/251887434
+        place: international
+        url: https://www.celeration.org/
+        description: Connect with the Precision Teaching community and learn how practitioners use the Standard Celeration Chart to see how a learner’s performance changes over time.
+
+  - id: research-journals
+    title: Research journals
+    branch: notebook
+    branch_label: Research journals
+    illustration: open-charter
+    intro: Select a journal title to visit its official website and browse its articles. Some articles are open access. Others may require a library login or subscription.
+    more_url: https://nasen.org.uk/journals
+    more_label: Explore access to all three journals through nasen
+    resources:
+      - title: Tizard Learning Disability Review (TLDR)
+        source: Emerald Publishing
+        url: https://www.emerald.com/tldr
+        description: Research, practice and lived experience with a focus on improving life for people with learning disabilities.
+      - title: Journal of Applied Research in Intellectual Disabilities (JARID)
+        source: Wiley
+        url: https://onlinelibrary.wiley.com/journal/14683148
+        description: Applied research on the lives, experiences and support of people with intellectual disabilities.
+      - title: Journal of Intellectual Disability Research (JIDR)
+        source: Wiley
+        url: https://onlinelibrary.wiley.com/journal/13652788
+        description: Studies of intellectual disability across disciplines, including health, development and quality of life.
+      - title: British Journal of Learning Disabilities
+        source: Wiley
+        url: https://onlinelibrary.wiley.com/journal/14683156
+        description: Inclusive research and first-hand accounts exploring the experiences of people with learning disabilities.
+      - title: Journal of Behavioral Education
+        source: Springer Nature
+        url: https://link.springer.com/journal/10864
+        description: Studies of behavioural approaches to teaching, assessing learning and evaluating educational interventions.
+      - title: British Journal of Special Education (BJSE)
+        source: nasen · Wiley
+        url: https://nasenjournals.onlinelibrary.wiley.com/journal/14678578
+        description: Research, policy and practice in special education for teachers, school leaders and researchers.
+      - title: Journal of Research in Special Educational Needs (JORSEN)
+        source: nasen · Wiley
+        url: https://nasenjournals.onlinelibrary.wiley.com/journal/14713802
+        description: International research on special educational needs and approaches to investigating inclusion.
+      - title: Support for Learning
+        source: nasen · Wiley
+        url: https://nasenjournals.onlinelibrary.wiley.com/journal/14679604
+        description: Read about classroom practice and the support available to learners with special educational needs.

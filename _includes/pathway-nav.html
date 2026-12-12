@@ -1,0 +1,30 @@
+<nav class="pathway wrap" aria-labelledby="project-stages">
+  <div class="parts-explainer">
+    <h2>How the three form parts fit together</h2>
+    <img class="parts-art" src="{{ '/assets/three-form-parts.webp' | relative_url }}" width="320" height="320" alt="">
+    <ul>
+      {% if page.section == 'staff' %}
+      <li><strong>Part 1 · Your project.</strong> Discuss your plans with your line manager, then describe your project in the online form and submit your responses.</li>
+      <li><strong>Part 2 · Ethics, safeguarding and data.</strong> Complete and submit the second form. The Research Unit reviews Parts 1 and 2 together.</li>
+      {% else %}
+      <li><strong>Part 1 · Your application.</strong> Once you have external ethics approval, complete the online form and submit your responses. {% if site.data.research.external_upload_url %}Upload your supporting documents using the separate link in Step 1.{% else %}Email your supporting documents to the Research Unit.{% endif %}</li>
+      <li><strong>Part 2 · Data and outputs.</strong> The Research Unit reviews your Part 1 responses and documents. If FAW agrees in principle to support your project, we’ll send you a link to complete the second form.</li>
+      {% endif %}
+      <li><strong>Part 3 · Acceptance and decision.</strong> Type your full name in the form and confirm your acceptance using your university, school or work account. FAW’s authorised approver records the decision and, if the project is approved, your authorised start date.</li>
+    </ul>
+  </div>
+  <div class="stage-instruction">
+    <img src="{{ '/assets/stage-flower-tap.webp' | relative_url }}" width="192" height="192" alt="">
+    <div>
+      <h2 id="project-stages" tabindex="-1">Choose a stage</h2>
+      <p>Select a card to open the guidance for that stage.</p>
+    </div>
+  </div>
+  <ol>
+    <li><a href="#part-1">{% include spot.html name="garden-seedling" %}<span><strong>Step 1</strong> {% if page.section == 'staff' %}Complete Part 1 about your project{% else %}Complete the Part 1 application form{% endif %}</span></a></li>
+    <li><a href="#part-2">{% include spot.html name="garden-sapling" %}<span><strong>Step 2</strong> {% if page.section == 'staff' %}Complete Part 2 on ethics and data{% else %}Complete Part 2 when FAW sends the link{% endif %}</span></a></li>
+    <li><a href="#part-3">{% include spot.html name="garden-young" %}<span><strong>Step 3</strong> Confirm acceptance online and wait for FAW’s decision</span></a></li>
+    <li><a href="#during-project">{% include spot.html name="garden-grown" %}<span><strong>During the project</strong> Request a change or report a concern</span></a></li>
+    <li><a href="#project-closure">{% include spot.html name="garden-return" %}<span><strong>At closure</strong> Complete the closure form and share your findings</span></a></li>
+  </ol>
+</nav>

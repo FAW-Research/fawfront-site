@@ -1,0 +1,11 @@
+<nav class="evidence-tree" aria-label="Research resource collections">
+  {% include evidence-tree-art.svg %}
+  <div class="evidence-branches">
+    {% for category in site.data.evidence.categories %}
+    <a class="evidence-branch{% if category.branch == 'notebook' %} evidence-notebook{% endif %}" data-branch="{{ category.branch | escape }}" href="#{{ category.id | escape }}">
+      {% if category.branch %}<svg class="evidence-region" viewBox="0 0 960 576" aria-hidden="true" focusable="false"><use href="#evidence-crown-{{ category.branch | escape }}"/></svg>{% endif %}
+      <span>{{ category.branch_label | default: category.title | escape }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</nav>

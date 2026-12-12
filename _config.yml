@@ -1,0 +1,22 @@
+title: The FAWfront
+description: Research, innovation and evidence into practice at Five Acre Wood School.
+url: "https://faw-research.github.io"
+baseurl: "/fawfront-site"
+markdown: kramdown
+collections:
+  work:
+    output: true
+    permalink: /our-work/:name/
+defaults:
+  - scope:
+      path: ""
+      type: work
+    values:
+      layout: content
+      section: work
+      work_entry: true
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - AGENTS.md

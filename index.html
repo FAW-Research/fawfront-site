@@ -1,0 +1,66 @@
+---
+layout: default
+title: Research and innovation at Five Acre Wood School
+home: true
+---
+<section class="hero" aria-labelledby="homepage-heading">
+  <div class="hero-copy wrap">
+    <p class="strapline">Research, Innovation &amp; Evidence into Practice</p>
+    <h1 id="homepage-heading">Research and innovation at <span>Five Acre Wood School</span></h1>
+    <p>We bring pupils, families, Five Acre Wood Staff Members and external researchers together to test ideas and improve practice in school.</p>
+  </div>
+  <div class="wrap grove">
+    <img class="grove-art" src="{{ '/assets/research-grove.webp' | relative_url }}" alt="" width="2172" height="724" fetchpriority="high">
+    <div class="routes">
+      <div class="route route-external">
+        <a class="route-link" href="{{ '/external-researchers/' | relative_url }}">
+          <svg class="grove-region" viewBox="0 0 1086 362" aria-hidden="true" focusable="false">
+            <use class="region-hit" href="#outline-external"/>
+            <g class="region-feedback"><use class="region-outline" href="#outline-external"/><g transform="translate(455 165) rotate(36)"><g class="sprout"><use href="#new-leaves"/></g></g></g>
+          </svg>
+          <div><h2>External researchers</h2><p>Branch out with a project at Five Acre Wood.</p></div>
+          <span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="route route-hub">
+        <a class="route-link" href="{{ '/about/' | relative_url }}">
+          <svg class="grove-region" viewBox="0 0 1086 362" aria-hidden="true" focusable="false">
+            <use class="region-hit" href="#outline-hub"/>
+            <g class="region-feedback"><use class="region-outline" href="#outline-hub"/></g>
+          </svg>
+          <div><h2>The FAWfront</h2><p>Meet the team and grow a project with us.</p></div>
+          <span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="route route-staff">
+        <a class="route-link" href="{{ '/staff/' | relative_url }}">
+          <svg class="grove-region" viewBox="0 0 1086 362" aria-hidden="true" focusable="false">
+            <use class="region-hit" href="#outline-staff"/>
+            <g class="region-feedback"><use class="region-outline" href="#outline-staff"/><g transform="translate(1037 181) rotate(33)"><g class="sprout"><use href="#new-leaves"/></g></g></g>
+          </svg>
+          <div><h2>Internal research</h2><p>Grow a project rooted in your school practice.</p></div>
+          <span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="home-guides" aria-labelledby="getting-involved">
+  <h2 class="wrap home-section-title" id="getting-involved" tabindex="-1">Getting involved in research</h2>
+  <nav class="wrap grove-guides" aria-labelledby="getting-involved">
+    <a class="grove-guide guide-routes" href="{{ '/choose-a-route/' | relative_url }}">
+      <img class="guide-art" src="{{ '/assets/route-signpost-tree.webp' | relative_url }}" width="512" height="384" alt="">
+      <div class="guide-copy"><h3>Which route should I use?</h3><p>Find the starting point for a school-led, external or joint project.</p></div>
+      <span class="guide-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="grove-guide guide-families" href="{{ '/pupils-and-families/' | relative_url }}">
+      <img class="guide-art" src="{{ '/assets/family-listening-tree.webp' | relative_url }}" width="512" height="384" alt="">
+      <div class="guide-copy"><h3>Key information for pupils, families and carers</h3><p>Find out what taking part involves, how to ask questions and how to share your ideas.</p></div>
+      <span class="guide-arrow" aria-hidden="true">→</span>
+    </a>
+  </nav>
+</section>
+<section class="wrap home-resources" aria-labelledby="charter-and-resources">
+  <h2 class="home-section-title" id="charter-and-resources">Charter and resources</h2>
+  {% include resource-cards.html %}
+</section>

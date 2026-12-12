@@ -1,0 +1,22 @@
+<div class="evidence-panel" id="{{ category.id | escape }}" tabindex="-1" role="region" aria-labelledby="{{ category.id | escape }}-heading">
+  <h3 class="illustrated-heading" id="{{ category.id | escape }}-heading"><svg class="spot" viewBox="0 0 72 54" aria-hidden="true" focusable="false"><use href="#{{ category.illustration | escape }}"/></svg>{{ category.title | escape }}</h3>
+  <p class="evidence-return"><a href="#research-evidence">Choose another branch</a></p>
+  {% if category.intro %}<p>{{ category.intro | escape }}</p>{% endif %}
+  <ul class="evidence-list" role="list">
+    {% for resource in category.resources %}
+    <li{% if resource.source %} class="journal-entry"{% endif %}>
+      {% if resource.place %}
+        {% assign place = site.data.evidence.places[resource.place] %}
+        <img class="evidence-flag" src="{{ place.image | relative_url | escape }}" width="96" height="76" loading="lazy" alt="">
+      {% endif %}
+      <div>
+        <a class="evidence-link" href="{{ resource.url | escape }}">{{ resource.title | escape }}</a>
+        <span class="evidence-source">{% if resource.source %}{{ resource.source | escape }}{% else %}{{ place.label | escape }}{% endif %}</span>
+        <p>{{ resource.description | escape }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if category.more_url %}<p><a href="{{ category.more_url | escape }}">{{ category.more_label | escape }}</a></p>{% endif %}
+  <p class="evidence-return"><a href="#research-evidence">Return to the research tree</a></p>
+</div>

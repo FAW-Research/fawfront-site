@@ -1,0 +1,15 @@
+---
+layout: content
+title: Our work and impact
+section: work
+description: News from the Research Unit, posters, papers and presentations, and what we learn about changes in school practice.
+---
+{% if site.work.size > 0 %}
+{% assign items = site.work | sort: 'date' | reverse %}
+{% for group in site.data.work_sections %}
+  {% include work-section.html %}
+{% endfor %}
+{% else %}
+<h2 class="illustrated-heading">{% include spot.html name="garden-seedling" %}Our first updates</h2>
+<p>We’ll share projects and publications here as they become available. When a project leads to a change for pupils, families or staff, we’ll describe what changed and how we know.</p>
+{% endif %}

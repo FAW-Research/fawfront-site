@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120">
+  <g stroke="#285b43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="12" width="132" height="84" rx="8" fill="#9cc5b1"/>
+    <rect x="20" y="18" width="120" height="70" rx="4" fill="#fff8e9" stroke-width="2"/>
+    <path d="M15 94H145L155 104Q155 108 148 108H12Q5 108 5 104Z" fill="#b8d8d5"/>
+    <path d="M67 95H93L95 99H65Z" fill="#649683" stroke-width="1.5"/>
+    <path d="M31 40Q36 36 42 28" fill="none" stroke-width="2"/>
+    <path d="M36 35Q28 34 29 27Q36 27 36 35Z" fill="#689a50" stroke="none"/>
+    <path d="M38 33Q39 25 47 25Q47 32 38 33Z" fill="#85ac54" stroke="none"/>
+    <path d="M52 34H101" stroke="#8f9d8e" stroke-width="4"/>
+    <rect x="29" y="46" width="102" height="29" rx="4" fill="#fff" stroke-width="2"/>
+    <path d="M117 52V69" stroke="#517b68" stroke-width="2"/>
+  </g>
+  <text x="35" y="65" fill="#224e3a" font-family="Arial, sans-serif" font-size="15">Alex Green</text>
+</svg>

@@ -1,0 +1,19 @@
+- id: news
+  title: News and project updates
+  kind: Project update
+  icon: message-flower
+- id: posters
+  title: Posters
+  kind: Poster
+  icon: findings-board
+- id: papers
+  title: Research papers
+  kind: Paper
+  icon: field-handbook
+- id: presentations
+  title: Presentations
+  kind: Presentation
+  icon: voices
+- id: impact
+  title: Impact in school
+  icon: garden-grown

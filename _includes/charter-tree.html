@@ -1,0 +1,20 @@
+<nav markdown="0" class="charter-map" id="charter-branches" tabindex="-1" aria-label="The three charter branches">
+  <p>Choose a branch to read the school’s commitments.</p>
+  <div class="charter-scene">
+    <img class="charter-people charter-school" src="{{ '/assets/charter-school.webp' | relative_url }}" width="380" height="361" alt="A teacher and pupils share ideas." loading="lazy">
+    <div class="charter-tree">
+      <img class="charter-art" src="{{ '/assets/charter-oak.svg' | relative_url }}" width="648" height="440" alt="">
+      <svg class="grove-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+          <path id="crown-engage" d="M7 214Q6 183 45 183Q69 172 84 195L93 203Q88 164 107 148Q133 125 151 140Q167 112 195 136Q182 97 211 88Q240 80 254 101Q277 81 290 111L303 158Q303 185 295 198Q272 185 252 196Q233 200 213 220Q188 260 148 261Q121 257 108 261L103 282L74 282L70 253Q17 262 7 232Z"/>
+          <path id="crown-conduct" d="M297 131Q298 116 311 111Q308 54 347 50Q361 47 373 57Q398 25 427 38Q457 39 454 78Q495 91 481 124Q471 142 450 144Q449 174 421 181L397 194Q377 212 357 259L328 278Q304 248 317 218L295 171Z"/>
+          <path id="crown-reflect" d="M363 274Q377 245 402 231Q418 216 443 220Q427 193 442 171Q452 156 467 160Q482 124 507 129Q525 130 523 151Q557 123 574 147Q588 167 565 188Q586 191 589 201Q624 177 633 208Q641 233 614 247Q598 273 570 256L541 243Q513 249 485 272Q454 291 412 275Q387 279 364 304Z"/>
+        </defs>
+      </svg>
+      {% include charter-choice.html key="engage" url="/charter/engage/" label="Engaging with research" %}
+      {% include charter-choice.html key="conduct" url="/charter/conduct/" label="Conducting research" %}
+      {% include charter-choice.html key="reflect" url="/charter/reflect/" label="Reflecting on our work" %}
+    </div>
+    <img class="charter-people charter-partners" src="{{ '/assets/charter-partners.webp' | relative_url }}" width="374" height="380" alt="A family and a researcher in conversation." loading="lazy">
+  </div>
+</nav>

@@ -1,0 +1,15 @@
+.pdf-reader { max-width: 54rem; padding-block: 1.5rem 3rem; }
+.pdf-reader h1 { margin: .75rem 0; font: 700 clamp(1.8rem, 4.5vw, 3rem)/1.15 var(--display); }
+.pdf-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem .9rem; padding: .65rem .9rem; background: #edf4e7; border-radius: .7rem; }
+.pdf-controls a, .pdf-return, .pdf-controls label { font-weight: 700; }
+.pdf-controls a, .pdf-return, .pdf-text summary { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.pdf-controls a[hidden], .pdf-page[hidden] { display: none; }
+.pdf-controls select { max-width: 100%; min-height: 2.65rem; margin-inline-start: .25rem; padding: .2rem; color: var(--ink); font: inherit; }
+.pdf-page { margin: .8rem auto 0; scroll-margin-block-start: 6rem; }
+.pdf-page h2 { font-size: 1.15rem; }
+.pdf-text summary { cursor: pointer; color: var(--green); text-decoration: underline; }
+.pdf-text p { max-width: 68ch; margin: .75rem 0; }
+.pdf-paper { position: relative; border: 1px solid var(--border); background: white; }
+.pdf-paper img { width: 100%; }
+.pdf-paper a { position: absolute; }
+.pdf-paper a:focus-visible, .pdf-paper a:hover { outline: 2px solid var(--green); }

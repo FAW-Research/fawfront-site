@@ -1,0 +1,69 @@
+---
+layout: default
+---
+<header class="page-heading">
+  <div class="wrap page-heading-inner">
+    <div class="page-intro">
+      <h1>{{ page.title }}</h1>
+      {% if page.motto %}<p class="pathway-motto">{{ page.motto }}</p>{% endif %}
+      {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+    </div>
+    {% if page.section == 'external' %}
+    <img class="page-illustration" src="{{ '/assets/grove-external.webp' | relative_url }}" width="648" height="440" alt="">
+    {% elsif page.section == 'staff' %}
+    <img class="page-illustration" src="{{ '/assets/grove-staff.webp' | relative_url }}" width="451" height="440" alt="">
+    {% elsif page.section == 'community' %}
+    <img class="page-illustration" src="{{ '/assets/family-listening-tree.webp' | relative_url }}" width="512" height="384" alt="">
+    {% elsif page.section == 'routes' %}
+    <img class="page-illustration" src="{{ '/assets/route-signpost-tree.webp' | relative_url }}" width="512" height="384" alt="">
+    {% elsif page.charter_branch %}
+    <svg class="page-illustration" viewBox="-4 -4 80 62" aria-hidden="true" focusable="false"><use href="#{{ page.branch_icon }}"/></svg>
+    {% elsif page.section == 'charter' %}
+    <svg class="page-illustration" viewBox="-4 -4 80 62" aria-hidden="true" focusable="false"><use href="#open-charter"/></svg>
+    {% elsif page.section == 'work' %}
+    <svg class="page-illustration" viewBox="-4 -4 80 62" aria-hidden="true" focusable="false"><use href="#findings-board"/></svg>
+    {% elsif page.section == 'privacy' or page.section == 'accessibility' %}
+    <svg class="page-illustration" viewBox="-4 -4 80 62" aria-hidden="true" focusable="false"><use href="#open-charter"/></svg>
+    {% elsif page.library_page %}
+    <svg class="page-illustration" viewBox="-4 -4 80 62" aria-hidden="true" focusable="false"><use href="#guide-folder"/></svg>
+    {% else %}
+    <img class="page-illustration" src="{{ '/assets/grove-hub.webp' | relative_url }}" width="796" height="418" alt="">
+    {% endif %}
+  </div>
+</header>
+{% if page.pathway %}{% include pathway-nav.html %}{% endif %}
+<div class="wrap page-body{% if page.pathway %} with-contact{% endif %}">
+  <article class="prose{% if page.pathway %} pathway-content{% endif %}">
+    {% if page.work_entry %}<p class="work-meta">{{ page.kind | default: 'Project update' | escape }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>{% endif %}
+    {{ content }}
+    {% if page.work_entry %}
+      {% assign outcome = page.impact | default: '' | strip %}
+      {% if outcome != '' %}<h2 class="illustrated-heading">{% include spot.html name="garden-grown" %}What changed in practice?</h2><p>{{ outcome | escape }}</p>{% endif %}
+      {% if page.resources.first %}
+      <h2 class="illustrated-heading">{% include spot.html name="field-handbook" %}Read or download</h2>
+      <ul class="work-files">
+        {% for resource in page.resources %}
+        <li><h3>{{ resource.title | escape }}</h3>
+          {% include document-actions.html title=resource.title pdf=resource.pdf pdf_download=resource.pdf_download slides=resource.slides view_url=resource.view_url %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    {% endif %}
+    {% if page.pathway %}{% include project-decision.html %}{% include project-follow-up.html %}
+    <p class="stage-return"><a href="#project-stages">Choose another stage</a></p>{% endif %}
+  </article>
+  {% if page.pathway %}
+  <aside id="project-email" tabindex="-1" class="page-aside" aria-labelledby="contact-heading">
+    <h2 id="contact-heading" class="aside-title">{% include spot.html name="message-flower" %}Contact the Research Unit</h2>
+    <a href="mailto:{{ site.data.research.email }}">{{ site.data.research.email }}</a>
+    <h3 class="email-checklist-title">Project email checklist</h3>
+    <p>Include these details so we can match your email to your project.</p>
+    <ul class="email-checklist" role="list">
+      <li>{% include spot.html name="project-title-icon" %}<span>Your <strong>project title</strong></span></li>
+      <li>{% include spot.html name="applicant-icon" %}<span>The <strong>lead applicant’s name</strong></span></li>
+      <li>{% include spot.html name="project-id-icon" %}<span>Your <strong>FAW ID number</strong>, if you’ve been issued one</span></li>
+    </ul>
+  </aside>
+  {% endif %}
+</div>

@@ -1,0 +1,106 @@
+<svg class="evidence-tree-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 576" width="960" height="576" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- The links reuse these same silhouettes for pointer and focus feedback. -->
+    <path id="evidence-left-leaves" d="M207 345
+      C183 351 160 350 141 346 C105 365 63 359 47 335
+      C26 302 48 267 91 262 C67 231 82 194 119 180
+      C163 163 199 185 216 224 C227 202 243 192 263 197
+      C301 205 309 246 292 283 C277 315 244 339 207 345Z"/>
+    <path id="evidence-glass-grip" d="M153 337 170 354 139 390
+      Q130 399 121 392 Q111 385 119 375Z"/>
+    <g id="evidence-crown-left">
+      <use href="#evidence-left-leaves"/><use href="#evidence-glass-grip"/><circle cx="193" cy="318" r="52"/>
+    </g>
+    <path id="evidence-crown-centre" d="M468 290
+      Q451 263 427 264 C392 264 366 282 340 259
+      C318 240 320 211 346 193 C315 163 319 113 352 78
+      C382 46 430 43 457 80 C469 40 500 12 536 12
+      C582 12 599 48 579 97 C613 75 648 88 651 124
+      C654 158 635 184 606 202 C633 213 635 240 616 260
+      C591 285 554 281 530 266 Q493 264 468 290Z"/>
+    <path id="evidence-right-leaves" d="M739 348
+      C694 345 658 315 657 272 C655 235 676 206 702 202
+      C727 198 745 216 752 244 C770 209 793 183 827 182
+      C866 180 884 217 861 251 C891 242 916 258 922 285
+      C930 322 903 347 859 350 Q794 370 739 348Z"/>
+    <path id="evidence-teaching-cover" d="M698 289
+      Q733 280 773 295 Q812 280 852 285 Q860 286 859 294
+      L855 371 Q854 380 845 379 Q801 370 780 379
+      Q770 386 760 381 Q740 372 697 378 Q682 380 684 369Z"/>
+    <g id="evidence-crown-right">
+      <use href="#evidence-right-leaves"/><use href="#evidence-teaching-cover"/>
+    </g>
+    <path id="evidence-crown-notebook" d="M336 516 358 467
+      Q362 458 374 456 C416 445 454 446 477 467
+      C501 446 543 445 582 456 Q594 458 598 468
+      L619 516 Q626 533 606 534 Q522 523 487 535
+      Q476 540 465 535 Q427 524 348 534 Q326 537 336 516Z"/>
+  </defs>
+
+  <!-- Shared trunk, with the roots showing beneath the field notebook. -->
+  <path fill="#087245" d="M418 459
+    C424 424 414 399 393 384 C373 369 352 367 327 376
+    C298 386 276 399 246 393 C222 390 204 382 188 368
+    L210 342 C231 362 252 368 272 361 C296 353 317 337 345 334
+    C376 331 402 339 425 355 C442 323 439 287 413 258
+    L452 241 474 286 Q502 247 539 222 L563 247
+    C524 273 502 303 498 339 Q495 360 503 379
+    C532 351 557 338 586 337 C610 335 631 345 650 355
+    C674 367 693 360 708 334 L734 355
+    C716 381 693 396 665 394 C639 393 619 382 596 376
+    C569 370 546 377 530 393 C512 411 507 433 512 460
+    L524 507 Q536 535 574 543 Q586 546 574 551
+    Q538 559 502 533 Q509 546 518 553 Q525 561 513 561
+    Q492 560 477 541 Q459 560 444 561 Q432 562 439 552
+    Q449 543 452 532 Q418 557 383 553 Q368 550 381 544
+    Q414 538 425 512Z"/>
+
+  <use class="evidence-crown" data-branch="left" href="#evidence-left-leaves" fill="#46b2dd"/>
+  <use class="evidence-crown" data-branch="centre" href="#evidence-crown-centre" fill="#8abd47"/>
+  <use class="evidence-crown" data-branch="right" href="#evidence-right-leaves" fill="#b48ac3"/>
+
+  <!-- Looking for evidence. -->
+  <g stroke-linejoin="round">
+    <use href="#evidence-glass-grip" fill="#075f42" stroke="#fff9ea" stroke-width="5"/>
+    <circle cx="193" cy="318" r="51" fill="#075f42" stroke="#fff9ea" stroke-width="6"/>
+    <circle cx="193" cy="318" r="38" fill="#fff7e6"/>
+  </g>
+  <g fill="#087245"><circle cx="174" cy="322" r="5.5"/><circle cx="193" cy="319" r="5.5"/><circle cx="212" cy="316" r="5.5"/></g>
+
+  <!-- Listening to different voices. -->
+  <g stroke="#fff9ea" stroke-width="6" stroke-linejoin="round">
+    <path fill="#f1aa32" d="M514 152 C550 145 580 163 581 190
+      C582 209 571 223 557 231 Q556 243 564 254
+      Q547 255 531 239 C502 243 477 233 470 212 C461 185 479 159 514 152Z"/>
+    <path fill="#c89ad5" d="M436 123 C470 117 499 134 502 159
+      C506 188 476 213 433 211 Q418 230 393 236 Q405 220 406 204
+      C387 195 378 180 382 164 C386 142 409 126 436 123Z"/>
+  </g>
+
+  <!-- A teaching handbook with a leaf and a seedling. -->
+  <use href="#evidence-teaching-cover" fill="#645071" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/>
+  <path fill="#fff7e6" d="M709 284 Q746 272 777 292 Q802 274 846 281
+    L842 363 Q803 355 770 371 Q744 355 695 366Z"/>
+  <path d="M777 292 770 367" fill="none" stroke="#e2cfb1" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#ecaa39" d="M808 266 Q808 263 812 263 L828 263 Q833 263 832 268
+    L830 310 819 302 807 311Z"/>
+  <path fill="#82b742" d="M713 349 Q717 343 721 340
+    C714 325 714 307 722 304 Q728 301 733 310 C736 297 744 293 750 296
+    C760 302 757 314 750 321 C760 321 756 335 745 339 Q734 342 725 341Z"/>
+  <path d="M789 351 Q807 344 827 350 M808 346 809 332" fill="none" stroke="#087245" stroke-width="3.5" stroke-linecap="round"/>
+  <path fill="#087245" d="M809 336 Q790 335 788 320 Q804 316 810 330 Q815 313 833 318 Q832 332 809 336Z"/>
+
+  <!-- The notebook at the roots opens the journals. -->
+  <use class="evidence-crown" data-branch="notebook" href="#evidence-crown-notebook" fill="#e2a339" stroke="#fff9ea" stroke-width="5"/>
+  <path fill="#fff7e6" d="M376 460 C417 449 455 451 477 473
+    C499 451 540 449 579 460 L604 520 Q521 509 477 528
+    Q438 509 352 520Z"/>
+  <path d="M477 473V524" fill="none" stroke="#e2cfb1" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#087245"><circle cx="397" cy="486" r="5.5"/><circle cx="418" cy="485" r="5.5"/><circle cx="439" cy="484" r="5.5"/></g>
+  <g transform="rotate(-21 527 489)">
+    <path fill="#eb9c25" d="M500 480H561V496H500Z"/>
+    <path fill="#e99d99" d="M556 480H564A8 8 0 0 1 564 496H556Z"/>
+    <path fill="#f8cf78" d="M502 480 486 488 502 496Z"/>
+    <path fill="#087245" d="M491 485 485 488 491 491Z"/>
+  </g>
+</svg>
