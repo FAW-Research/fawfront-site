@@ -628,13 +628,6 @@ html { scroll-padding-block: 1rem 4.75rem; }
 @media (prefers-reduced-motion: reduce) { .nav-caret { transition: none; } }
 
 /* Header: links to the school's other websites, top right. */
-.header-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; width: 100%; flex-wrap: wrap; }
-.site-header .other-sites { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem 1.1rem; width: auto; border: 0; padding: 0; }
-.site-header .other-sites .other-sites-label { color: #4d6153; text-decoration: none; font-size: .78rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
-.site-header .other-sites a { min-height: 2.75rem; gap: .3rem; color: var(--green); font-size: .84rem; font-weight: 600; text-decoration: underline; text-decoration-color: #b9d3ad; text-underline-offset: .2em; }
-.site-header .other-sites a:hover { text-decoration-color: currentColor; }
-@media (max-width: 51rem) { .header-top { align-items: flex-start; } .site-header .other-sites { order: 2; width: 100%; } }
-@media print { .other-sites { display: none; } }
 
 /* Our other sites: tiles */
 .prose .site-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.1rem; margin: .5rem 0 0; padding: 0; list-style: none; }
