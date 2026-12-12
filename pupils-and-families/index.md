@@ -1,5 +1,6 @@
 ---
 layout: content
+back_label: "Pupils and families"
 title: Key information for pupils, families and carers
 section: community
 description: Taking part in research at Five Acre Wood is voluntary. Pupils receive their usual teaching and support whatever they or their families decide.
