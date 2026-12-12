@@ -15,7 +15,9 @@ If a page, form, poster or presentation is difficult to use, email [the Research
 
 ## Accessibility of this website
 
-Our target is WCAG 2.2 level AA. A full assessment of the live website, linked application forms and documents is pending. The current Research Handbook PDF (version 1.2) has selectable text but lacks structure tags and bookmarks. This can make it harder to move between sections with assistive technology. Contact the unit if you need another format.
+Our target is WCAG 2.2 level AA. On 12 December 2026 we tested every page with automated tools against WCAG 2.2 level AA, at desktop and mobile sizes, and checked keyboard navigation. We fixed the one issue found. Testing with screen readers, and of the linked application forms, is still to be done. The current Research Handbook PDF (version 1.2) has selectable text but lacks structure tags and bookmarks. This can make it harder to move between sections with assistive technology. Contact the unit if you need another format.
+
+We will review this statement by December 2027, or sooner if the website changes significantly.
 
 ## Reporting an unresolved problem
 

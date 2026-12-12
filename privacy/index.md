@@ -7,7 +7,7 @@ description: How your information is used when you visit The FAWfront, contact t
 
 ## Browsing this website
 
-You can read the website and its public documents without registering. The site code uses no analytics cookies or tracking scripts. On the published GitHub Pages site, GitHub logs visitors’ IP addresses for security. This applies even when you browse without a GitHub account. [About GitHub Pages and visitor data](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+You can read the website and its public documents without registering. The website sets no cookies and uses no analytics or tracking scripts, so there is nothing to accept or decline. On the published GitHub Pages site, GitHub logs visitors’ IP addresses for security. This applies even when you browse without a GitHub account. [About GitHub Pages and visitor data](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
 ## Contacting the Research Unit or applying for a project
 
@@ -20,6 +20,10 @@ The application links take you to Microsoft Forms. Supporting documents go to th
 Within Five Acre Wood School, only members of the Research Unit and the Senior Leadership Team may access your application and supporting documents when they need them to review or oversee your project. The same rule applies to records of decisions, amendments and project closure.
 
 If you are taking part in a study, its participant information sheet explains how that particular study will use your information.
+
+## How long we keep your information
+
+We keep applications, supporting documents and decision records in line with the school’s records retention policy, then delete them securely. Ask [the Research Unit](mailto:{{ site.data.research.email }}) if you would like to know the period that applies to your records.
 
 ## Your information and your rights
 
