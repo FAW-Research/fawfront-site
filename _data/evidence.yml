@@ -55,6 +55,11 @@ categories:
         place: us
         url: https://ies.ed.gov/about/national-center-education-research-ncer
         description: Explore the education research and researcher training funded by the US Institute of Education Sciences.
+      - title: The Wing Institute
+        publisher_source: https://www.winginstitute.org/about-us
+        place: us
+        url: https://www.winginstitute.org/
+        description: Read research summaries on what helps pupils succeed in school, such as well-trained teachers, instructional leadership and explicit instruction. The Wing Institute, an independent nonprofit, synthesises education research and links to existing studies.
 
   - id: send-and-inclusion
     title: Special educational needs, disabilities and inclusion
@@ -141,6 +146,11 @@ categories:
         place: international
         url: https://www.celeration.org/
         description: Connect with the Precision Teaching community and learn how practitioners use the Standard Celeration Chart to see how a learner’s performance changes over time.
+      - title: Morningside Academy
+        publisher_source: https://projects.propublica.org/nonprofits/organizations/911183562
+        place: us
+        url: https://morningsideacademy.org/
+        description: Learn about the Morningside Model of Generative Instruction, developed at a nonprofit school in Seattle for pupils who need to catch up. Its Teachers’ Academy offers training and coaching for schools that use the model.
 
   - id: research-journals
     title: Research journals
