@@ -7,6 +7,6 @@ branch_icon: open-charter
 ---
 {% include charter/engage.md %}
 
-[Find and use research evidence]({{ '/guidance/' | relative_url }}#research-evidence)
+[Find and use research evidence]({{ '/guidance/research-evidence/' | relative_url }})
 
 [Return to the charter tree]({{ '/charter/' | relative_url }}#charter-branches)

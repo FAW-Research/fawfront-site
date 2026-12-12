@@ -99,7 +99,12 @@ def check(root, base):
         expected = {base + "/charter/" + name + "/" for name in ("engage", "conduct", "reflect")}
         require(expected <= set(class_links(charter, "branch-choice")), "Check the three charter branches")
 
-    guidance = core_page("/guidance/")
+    hub = core_page("/guidance/")
+    if hub:
+        pages_needed = {base + "/guidance/school-documents/", base + "/guidance/research-evidence/"}
+        require(pages_needed <= set(class_links(hub, "guide-tile")), "Check the two Guidance tiles")
+    core_page("/guidance/school-documents/")
+    guidance = core_page("/guidance/research-evidence/")
     if guidance:
         choices = set(class_links(guidance, "evidence-branch"))
         anchors = {"#educational-research", "#send-and-inclusion", "#professional-development", "#research-journals"}

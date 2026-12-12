@@ -5,6 +5,16 @@
   if (/\/research-governance\/$/.test(window.location.pathname) && moved[id]) window.location.replace(moved[id]);
 })();
 
+// Links to the earlier single Guidance page go to its two new pages.
+(function () {
+  if (!/\/guidance\/$/.test(window.location.pathname)) return;
+  const id = window.location.hash.slice(1);
+  const branches = ["educational-research", "send-and-inclusion", "professional-development", "research-journals", "reading-motto"];
+  if (id === "school-guidance") window.location.replace("school-documents/");
+  else if (id === "research-evidence") window.location.replace("research-evidence/");
+  else if (branches.includes(id)) window.location.replace("research-evidence/#" + id);
+})();
+
 // Visitors may have links to a branch from the earlier, single-page charter.
 function followPreviousCharterLink() {
   const id = window.location.hash.slice(1);

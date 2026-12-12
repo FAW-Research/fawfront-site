@@ -245,6 +245,7 @@ body:has(.nav-staff:focus-visible) .route-staff {
 .route-options .resource-card { --feature-bg: var(--card); --feature-line: var(--card-border); }
 .route-options img { width: clamp(4rem, 12vw, 7rem); height: 4.65rem; object-fit: contain; flex: none; }
 .evidence-section { margin-top: 2.5rem; }
+.prose > .evidence-section:first-child { margin-top: 0; }
 .evidence-tree { position: relative; width: min(100%, 42rem); margin: 1rem auto 1.55rem; }
 .prose .reading-motto {
   width: min(100%, 42rem); margin: 0 auto 1.55rem;
