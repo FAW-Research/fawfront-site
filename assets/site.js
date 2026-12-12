@@ -111,3 +111,15 @@ for (const group of document.querySelectorAll(".nav-group")) {
   window.addEventListener("hashchange", () => { moved = true; update(); });
   update();
 })();
+
+// Copy the research email address, for devices with no mail app set up.
+for (const button of document.querySelectorAll(".copy-email")) {
+  if (!navigator.clipboard) continue;
+  button.hidden = false;
+  const status = button.parentElement.querySelector(".copy-status");
+  button.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(button.dataset.email); status.textContent = "Copied"; }
+    catch (error) { status.textContent = "Select the address to copy it"; }
+    setTimeout(() => { status.textContent = ""; }, 4000);
+  });
+}

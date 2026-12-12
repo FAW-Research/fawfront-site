@@ -58,7 +58,7 @@ layout: default
   {% if page.pathway %}
   <aside id="project-email" tabindex="-1" class="page-aside" aria-labelledby="contact-heading">
     <h2 id="contact-heading" class="aside-title">{% include spot.html name="message-flower" %}Contact the Research Unit</h2>
-    <a href="mailto:{{ site.data.research.email }}">{{ site.data.research.email }}</a>
+    <p class="aside-email">{% include email-address.html %}</p>
     <h3 class="email-checklist-title">Project email checklist</h3>
     <p>Include these details so we can match your email to your project.</p>
     <ul class="email-checklist" role="list">
