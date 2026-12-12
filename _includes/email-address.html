@@ -1,2 +1,2 @@
-<span class="email-address"><a href="mailto:{{ site.data.research.email }}">{{ site.data.research.email }}</a> <button type="button" class="copy-email" data-email="{{ site.data.research.email }}" hidden>Copy address</button><span class="copy-status" role="status"></span></span>
-{%- comment -%} The research email as a link, with a Copy address button for visitors whose device has no mail app set up. The button stays hidden without JavaScript. {%- endcomment -%}
+<span class="email-address"><span class="email-text">{{ site.data.research.email }}</span> <button type="button" class="copy-email" data-email="{{ site.data.research.email }}" hidden>Copy address</button><span class="copy-status" role="status"></span></span>
+{%- comment -%} The research email as plain text, with a Copy address button (shown when the browser can copy). Visitors paste it into their own email. {%- endcomment -%}

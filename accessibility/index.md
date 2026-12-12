@@ -11,7 +11,7 @@ The homepage illustrations and their text labels open the same destinations. You
 
 ## Get help or request another format
 
-If a page, form, poster or presentation is difficult to use, email [the Research Unit](mailto:{{ site.data.research.email }}). Tell us which page or resource you were using, what you were trying to do and which format would help. You can also call the school office on [{{ site.data.research.school_phone }}]({{ site.data.research.school_phone_link }}) and ask for the Research Unit.
+If a page, form, poster or presentation is difficult to use, email the Research Unit at {% include email-address.html %}. Tell us which page or resource you were using, what you were trying to do and which format would help. You can also call the school office on [{{ site.data.research.school_phone }}]({{ site.data.research.school_phone_link }}) and ask for the Research Unit.
 
 ## Accessibility of this website
 
